@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "title": "Cowboy Bebop",
+    "image": "https://cdn.myanimelist.net/images/anime/4/19644.jpg",
+    "year": 1998,
+    "score": 8.75,
+    "type": "TV"
+  },
+  {
+    "id": 5,
+    "title": "Cowboy Bebop: Tengoku no Tobira",
+    "image": "https://cdn.myanimelist.net/images/anime/1439/93480.jpg",
+    "year": "Неизвестно",
+    "score": 8.38,
+    "type": "Movie"
+  },
+  {
+    "id": 6,
+    "title": "Trigun",
+    "image": "https://cdn.myanimelist.net/images/anime/1130/120002.jpg",
+    "year": 1998,
+    "score": 8.22,
+    "type": "TV"
+  },
+  {
+    "id": 7,
+    "title": "Witch Hunter Robin",
+    "image": "https://cdn.myanimelist.net/images/anime/10/19969.jpg",
+    "year": 2002,
+    "score": 7.23,
+    "type": "TV"
+  },
+  {
+    "id": 8,
+    "title": "Bouken Ou Beet",
+    "image": "https://cdn.myanimelist.net/images/anime/7/21569.jpg",
+    "year": 2004,
+    "score": 6.92,
+    "type": "TV"
+  },
+  {
+    "id": 15,
+    "title": "Eyeshield 21",
+    "image": "https://cdn.myanimelist.net/images/anime/1079/133529.jpg",
+    "year": 2005,
+    "score": 7.91,
+    "type": "TV"
+  },
+  {
+    "id": 16,
+    "title": "Hachimitsu to Clover",
+    "image": "https://cdn.myanimelist.net/images/anime/1301/133577.jpg",
+    "year": 2005,
+    "score": 7.98,
+    "type": "TV"
+  },
+  {
+    "id": 17,
+    "title": "Hungry Heart: Wild Striker",
+    "image": "https://cdn.myanimelist.net/images/anime/12/49655.jpg",
+    "year": 2002,
+    "score": 7.54,
+    "type": "TV"
+  },
+  {
+    "id": 18,
+    "title": "Initial D Fourth Stage",
+    "image": "https://cdn.myanimelist.net/images/anime/9/10521.jpg",
+    "year": 2004,
+    "score": 8.17,
+    "type": "TV"
+  },
+  {
+    "id": 19,
+    "title": "Monster",
+    "image": "https://cdn.myanimelist.net/images/anime/10/18793.jpg",
+    "year": 2004,
+    "score": 8.89,
+    "type": "TV"
+  },
+  {
+    "id": 20,
+    "title": "Naruto",
+    "image": "https://cdn.myanimelist.net/images/anime/1141/142503.jpg",
+    "year": 2002,
+    "score": 8.01,
+    "type": "TV"
+  },
+  {
+    "id": 21,
+    "title": "One Piece",
+    "image": "https://cdn.myanimelist.net/images/anime/1244/138851.jpg",
+    "year": 1999,
+    "score": 8.73,
+    "type": "TV"
+  },
+  {
+    "id": 22,
+    "title": "Tennis no Oujisama",
+    "image": "https://cdn.myanimelist.net/images/anime/6/21624.jpg",
+    "year": 2001,
+    "score": 7.84,
+    "type": "TV"
+  },
+  {
+    "id": 23,
+    "title": "Ring ni Kakero 1",
+    "image": "https://cdn.myanimelist.net/images/anime/1121/149685.jpg",
+    "year": 2004,
+    "score": 6.35,
+    "type": "TV"
+  },
+  {
+    "id": 24,
+    "title": "School Rumble",
+    "image": "https://cdn.myanimelist.net/images/anime/1465/142014.jpg",
+    "year": 2004,
+    "score": 7.88,
+    "type": "TV"
+  },
+  {
+    "id": 25,
+    "title": "Sunabouzu",
+    "image": "https://cdn.myanimelist.net/images/anime/6/75536.jpg",
+    "year": 2004,
+    "score": 7.36,
+    "type": "TV"
+  },
+  {
+    "id": 26,
+    "title": "Texhnolyze",
+    "image": "https://cdn.myanimelist.net/images/anime/1027/131977.jpg",
+    "year": 2003,
+    "score": 7.75,
+    "type": "TV"
+  },
+  {
+    "id": 27,
+    "title": "Trinity Blood",
+    "image": "https://cdn.myanimelist.net/images/anime/10/24649.jpg",
+    "year": 2005,
+    "score": 7.28,
+    "type": "TV"
+  },
+  {
+    "id": 28,
+    "title": "Yakitate!! Japan",
+    "image": "https://cdn.myanimelist.net/images/anime/3/76432.jpg",
+    "year": 2004,
+    "score": 7.91,
+    "type": "TV"
+  },
+  {
+    "id": 29,
+    "title": "Zipang",
+    "image": "https://cdn.myanimelist.net/images/anime/13/75740.jpg",
+    "year": 2004,
+    "score": 7.49,
+    "type": "TV"
+  },
+  {
+    "id": 30,
+    "title": "Shinseiki Evangelion",
+    "image": "https://cdn.myanimelist.net/images/anime/1314/108941.jpg",
+    "year": 1995,
+    "score": 8.36,
+    "type": "TV"
+  },
+  {
+    "id": 31,
+    "title": "Shinseiki Evangelion Movie: Shi to Shinsei",
+    "image": "https://cdn.myanimelist.net/images/anime/1993/113122.jpg",
+    "year": "Неизвестно",
+    "score": 7.49,
+    "type": "Movie"
+  },
+  {
+    "id": 32,
+    "title": "Shinseiki Evangelion Movie: Air/Magokoro wo, Kimi ni",
+    "image": "https://cdn.myanimelist.net/images/anime/1404/98182.jpg",
+    "year": "Неизвестно",
+    "score": 8.56,
+    "type": "Movie"
+  },
+  {
+    "id": 33,
+    "title": "Kenpuu Denki Berserk",
+    "image": "https://cdn.myanimelist.net/images/anime/1384/119988.jpg",
+    "year": 1997,
+    "score": 8.61,
+    "type": "TV"
+  },
+  {
+    "id": 43,
+    "title": "Koukaku Kidoutai",
+    "image": "https://cdn.myanimelist.net/images/anime/10/82594.jpg",
+    "year": "Неизвестно",
+    "score": 8.27,
+    "type": "Movie"
+  },
+  {
+    "id": 44,
+    "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Tsuioku-hen",
+    "image": "https://cdn.myanimelist.net/images/anime/1656/137618.jpg",
+    "year": "Неизвестно",
+    "score": 8.69,
+    "type": "OVA"
+  },
+  {
+    "id": 45,
+    "title": "Rurouni Kenshin: Meiji Kenkaku Romantan",
+    "image": "https://cdn.myanimelist.net/images/anime/1346/119505.jpg",
+    "year": 1996,
+    "score": 8.28,
+    "type": "TV"
+  },
+  {
+    "id": 46,
+    "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Ishinshishi e no Chinkonka",
+    "image": "https://cdn.myanimelist.net/images/anime/4/47845.jpg",
+    "year": "Неизвестно",
+    "score": 7.55,
+    "type": "Movie"
+  },
+  {
+    "id": 47,
+    "title": "Akira",
+    "image": "https://cdn.myanimelist.net/images/anime/1408/114012.jpg",
+    "year": "Неизвестно",
+    "score": 8.16,
+    "type": "Movie"
+  },
+  {
+    "id": 48,
+    "title": ".hack//Sign",
+    "image": "https://cdn.myanimelist.net/images/anime/1443/94665.jpg",
+    "year": 2002,
+    "score": 6.94,
+    "type": "TV"
+  },
+  {
+    "id": 49,
+    "title": "Aa! Megami-sama!",
+    "image": "https://cdn.myanimelist.net/images/anime/1566/152081.jpg",
+    "year": "Неизвестно",
+    "score": 7.27,
+    "type": "OVA"
+  },
+  {
+    "id": 50,
+    "title": "Aa! Megami-sama! (TV)",
+    "image": "https://cdn.myanimelist.net/images/anime/1976/99376.jpg",
+    "year": 2005,
+    "score": 7.31,
+    "type": "TV"
+  },
+  {
+    "id": 51,
+    "title": "Tenshi Kinryouku",
+    "image": "https://cdn.myanimelist.net/images/anime/1627/146055.jpg",
+    "year": "Неизвестно",
+    "score": 6.23,
+    "type": "OVA"
+  },
+  {
+    "id": 52,
+    "title": "Kidou Tenshi Angelic Layer",
+    "image": "https://cdn.myanimelist.net/images/anime/1192/113699.jpg",
+    "year": 2001,
+    "score": 7.26,
+    "type": "TV"
+  },
+  {
+    "id": 53,
+    "title": "Ai Yori Aoshi",
+    "image": "https://cdn.myanimelist.net/images/anime/7/10172.jpg",
+    "year": 2002,
+    "score": 7.1,
+    "type": "TV"
+  },
+  {
+    "id": 54,
+    "title": "Appleseed (Movie)",
+    "image": "https://cdn.myanimelist.net/images/anime/9/57231.jpg",
+    "year": "Неизвестно",
+    "score": 7.05,
+    "type": "Movie"
+  },
+  {
+    "id": 55,
+    "title": "Arc the Lad",
+    "image": "https://cdn.myanimelist.net/images/anime/3/49041.jpg",
+    "year": 1999,
+    "score": 6.48,
+    "type": "TV"
+  },
+  {
+    "id": 56,
+    "title": "Avenger",
+    "image": "https://cdn.myanimelist.net/images/anime/13/19921.jpg",
+    "year": 2003,
+    "score": 5.85,
+    "type": "TV"
+  },
+  {
+    "id": 57,
+    "title": "Beck",
+    "image": "https://cdn.myanimelist.net/images/anime/11/11636.jpg",
+    "year": 2004,
+    "score": 8.29,
+    "type": "TV"
+  },
+  {
+    "id": 58,
+    "title": "Blue Gender",
+    "image": "https://cdn.myanimelist.net/images/anime/1/2023.jpg",
+    "year": 1999,
+    "score": 7.01,
+    "type": "TV"
+  },
+  {
+    "id": 59,
+    "title": "Chobits",
+    "image": "https://cdn.myanimelist.net/images/anime/4/24648.jpg",
+    "year": 2002,
+    "score": 7.39,
+    "type": "TV"
+  },
+  {
+    "id": 60,
+    "title": "Chrno Crusade",
+    "image": "https://cdn.myanimelist.net/images/anime/13/14141.jpg",
+    "year": 2003,
+    "score": 7.59,
+    "type": "TV"
+  },
+  {
+    "id": 61,
+    "title": "D.N.Angel",
+    "image": "https://cdn.myanimelist.net/images/anime/1126/98904.jpg",
+    "year": 2003,
+    "score": 7.15,
+    "type": "TV"
+  },
+  {
+    "id": 62,
+    "title": "D.C.: Da Capo",
+    "image": "https://cdn.myanimelist.net/images/anime/4/73936.jpg",
+    "year": 2003,
+    "score": 6.7,
+    "type": "TV"
+  },
+  {
+    "id": 63,
+    "title": "DearS",
+    "image": "https://cdn.myanimelist.net/images/anime/1207/98872.jpg",
+    "year": 2004,
+    "score": 6.54,
+    "type": "TV"
+  },
+  {
+    "id": 64,
+    "title": "Rozen Maiden",
+    "image": "https://cdn.myanimelist.net/images/anime/1424/108431.jpg",
+    "year": 2004,
+    "score": 7.4,
+    "type": "TV"
+  },
+  {
+    "id": 65,
+    "title": "Rozen Maiden: Träumend",
+    "image": "https://cdn.myanimelist.net/images/anime/4/10242.jpg",
+    "year": 2005,
+    "score": 7.61,
+    "type": "TV"
+  },
+  {
+    "id": 66,
+    "title": "Azumanga Daiou The Animation",
+    "image": "https://cdn.myanimelist.net/images/anime/1066/117358.jpg",
+    "year": 2002,
+    "score": 8.07,
+    "type": "TV"
+  },
+  {
+    "id": 67,
+    "title": "Basilisk: Kouga Ninpou Chou",
+    "image": "https://cdn.myanimelist.net/images/anime/1103/133549.jpg",
+    "year": 2005,
+    "score": 7.53,
+    "type": "TV"
+  },
+  {
+    "id": 68,
+    "title": "Black Cat",
+    "image": "https://cdn.myanimelist.net/images/anime/1183/133280.jpg",
+    "year": 2005,
+    "score": 7.31,
+    "type": "TV"
+  },
+  {
+    "id": 69,
+    "title": "Cluster Edge",
+    "image": "https://cdn.myanimelist.net/images/anime/1980/103243.jpg",
+    "year": 2005,
+    "score": 6.3,
+    "type": "TV"
+  },
+  {
+    "id": 71,
+    "title": "Full Metal Panic!",
+    "image": "https://cdn.myanimelist.net/images/anime/2/75259.jpg",
+    "year": 2002,
+    "score": 7.59,
+    "type": "TV"
+  },
+  {
+    "id": 72,
+    "title": "Full Metal Panic? Fumoffu",
+    "image": "https://cdn.myanimelist.net/images/anime/4/75260.jpg",
+    "year": 2003,
+    "score": 8.02,
+    "type": "TV"
+  },
+  {
+    "id": 73,
+    "title": "Full Metal Panic! The Second Raid",
+    "image": "https://cdn.myanimelist.net/images/anime/11/75261.jpg",
+    "year": 2005,
+    "score": 7.91,
+    "type": "TV"
+  },
+  {
+    "id": 74,
+    "title": "Gakuen Alice",
+    "image": "https://cdn.myanimelist.net/images/anime/4/18118.jpg",
+    "year": 2004,
+    "score": 7.64,
+    "type": "TV"
+  },
+  {
+    "id": 75,
+    "title": "Soukyuu no Fafner: Dead Aggressor",
+    "image": "https://cdn.myanimelist.net/images/anime/3/50365.jpg",
+    "year": 2004,
+    "score": 7.25,
+    "type": "TV"
+  },
+  {
+    "id": 76,
+    "title": "Mahou Shoujo Lyrical Nanoha",
+    "image": "https://cdn.myanimelist.net/images/anime/1052/136283.jpg",
+    "year": 2004,
+    "score": 7.41,
+    "type": "TV"
+  },
+  {
+    "id": 77,
+    "title": "Mahou Shoujo Lyrical Nanoha A's",
+    "image": "https://cdn.myanimelist.net/images/anime/4/6767.jpg",
+    "year": 2005,
+    "score": 7.95,
+    "type": "TV"
+  },
+  {
+    "id": 79,
+    "title": "Shuffle!",
+    "image": "https://cdn.myanimelist.net/images/anime/1290/133860.jpg",
+    "year": 2005,
+    "score": 7,
+    "type": "TV"
+  },
+  {
+    "id": 80,
+    "title": "Kidou Senshi Gundam",
+    "image": "https://cdn.myanimelist.net/images/anime/5/88524.jpg",
+    "year": 1979,
+    "score": 7.77,
+    "type": "TV"
+  },
+  {
+    "id": 81,
+    "title": "Kidou Senshi Gundam: Dai 08 MS Shoutai",
+    "image": "https://cdn.myanimelist.net/images/anime/9/75618.jpg",
+    "year": "Неизвестно",
+    "score": 7.99,
+    "type": "OVA"
+  },
+  {
+    "id": 82,
+    "title": "Kidou Senshi Gundam 0080: Pocket no Naka no Sensou",
+    "image": "https://cdn.myanimelist.net/images/anime/1839/92857.jpg",
+    "year": "Неизвестно",
+    "score": 8,
+    "type": "OVA"
+  },
+  {
+    "id": 83,
+    "title": "Kidou Senshi Gundam: Dai 08 MS Shoutai - Miller's Report",
+    "image": "https://cdn.myanimelist.net/images/anime/1132/100198.jpg",
+    "year": "Неизвестно",
+    "score": 6.74,
+    "type": "Movie"
+  },
+  {
+    "id": 84,
+    "title": "Kidou Senshi Gundam 0083: Stardust Memory",
+    "image": "https://cdn.myanimelist.net/images/anime/13/26654.jpg",
+    "year": "Неизвестно",
+    "score": 7.21,
+    "type": "OVA"
+  },
+  {
+    "id": 85,
+    "title": "Kidou Senshi Zeta Gundam",
+    "image": "https://cdn.myanimelist.net/images/anime/6/11153.jpg",
+    "year": 1985,
+    "score": 7.89,
+    "type": "TV"
+  },
+  {
+    "id": 86,
+    "title": "Kidou Senshi Gundam ZZ",
+    "image": "https://cdn.myanimelist.net/images/anime/1964/149469.jpg",
+    "year": 1986,
+    "score": 6.68,
+    "type": "TV"
+  },
+  {
+    "id": 87,
+    "title": "Kidou Senshi Gundam: Gyakushuu no Char",
+    "image": "https://cdn.myanimelist.net/images/anime/1523/92371.jpg",
+    "year": "Неизвестно",
+    "score": 7.69,
+    "type": "Movie"
+  },
+  {
+    "id": 88,
+    "title": "Kidou Senshi Gundam F91",
+    "image": "https://cdn.myanimelist.net/images/anime/1637/95288.jpg",
+    "year": "Неизвестно",
+    "score": 6.59,
+    "type": "Movie"
+  },
+  {
+    "id": 89,
+    "title": "Kidou Senshi Victory Gundam",
+    "image": "https://cdn.myanimelist.net/images/anime/1913/102693.jpg",
+    "year": 1993,
+    "score": 6.71,
+    "type": "TV"
+  },
+  {
+    "id": 90,
+    "title": "Shin Kidou Senki Gundam Wing",
+    "image": "https://cdn.myanimelist.net/images/anime/1884/114414.jpg",
+    "year": 1995,
+    "score": 7.66,
+    "type": "TV"
+  },
+  {
+    "id": 91,
+    "title": "Shin Kidou Senki Gundam Wing: Endless Waltz",
+    "image": "https://cdn.myanimelist.net/images/anime/1724/149786.jpg",
+    "year": "Неизвестно",
+    "score": 7.73,
+    "type": "OVA"
+  },
+  {
+    "id": 92,
+    "title": "Kidou Shinseiki Gundam X",
+    "image": "https://cdn.myanimelist.net/images/anime/10/16054.jpg",
+    "year": 1996,
+    "score": 7.34,
+    "type": "TV"
+  },
+  {
+    "id": 93,
+    "title": "Kidou Senshi Gundam SEED",
+    "image": "https://cdn.myanimelist.net/images/anime/1792/91081.jpg",
+    "year": 2002,
+    "score": 7.73,
+    "type": "TV"
+  },
+  {
+    "id": 94,
+    "title": "Kidou Senshi Gundam SEED Destiny",
+    "image": "https://cdn.myanimelist.net/images/anime/1700/91080.jpg",
+    "year": 2004,
+    "score": 7.17,
+    "type": "TV"
+  },
+  {
+    "id": 95,
+    "title": "Turn A Gundam",
+    "image": "https://cdn.myanimelist.net/images/anime/4/78330.jpg",
+    "year": 1999,
+    "score": 7.8,
+    "type": "TV"
+  },
+  {
+    "id": 96,
+    "title": "Kidou Butouden G Gundam",
+    "image": "https://cdn.myanimelist.net/images/anime/1187/133654.jpg",
+    "year": 1994,
+    "score": 7.58,
+    "type": "TV"
+  },
+  {
+    "id": 97,
+    "title": "Last Exile",
+    "image": "https://cdn.myanimelist.net/images/anime/7/10888.jpg",
+    "year": 2003,
+    "score": 7.78,
+    "type": "TV"
+  },
+  {
+    "id": 98,
+    "title": "Mai-HiME",
+    "image": "https://cdn.myanimelist.net/images/anime/13/7226.jpg",
+    "year": 2004,
+    "score": 7.39,
+    "type": "TV"
+  },
+  {
+    "id": 99,
+    "title": "Mai-Otome",
+    "image": "https://cdn.myanimelist.net/images/anime/2/46897.jpg",
+    "year": 2005,
+    "score": 7.27,
+    "type": "TV"
+  },
+  {
+    "id": 100,
+    "title": "Shin Shirayuki-hime Densetsu Prétear",
+    "image": "https://cdn.myanimelist.net/images/anime/9/11709.jpg",
+    "year": 2001,
+    "score": 7.15,
+    "type": "TV"
+  },
+  {
+    "id": 101,
+    "title": "Air",
+    "image": "https://cdn.myanimelist.net/images/anime/1825/146531.jpg",
+    "year": 2005,
+    "score": 7.27,
+    "type": "TV"
+  },
+  {
+    "id": 102,
+    "title": "Aishiteruze Baby★★",
+    "image": "https://cdn.myanimelist.net/images/anime/2/69665.jpg",
+    "year": 2004,
+    "score": 7.43,
+    "type": "TV"
+  },
+  {
+    "id": 103,
+    "title": "Akazukin Chacha",
+    "image": "https://cdn.myanimelist.net/images/anime/1098/108972.jpg",
+    "year": 1994,
+    "score": 7.41,
+    "type": "TV"
+  },
+  {
+    "id": 104,
+    "title": "Ayashi no Ceres",
+    "image": "https://cdn.myanimelist.net/images/anime/1287/134408.jpg",
+    "year": 2000,
+    "score": 7.17,
+    "type": "TV"
+  },
+  {
+    "id": 105,
+    "title": "Boys Be...",
+    "image": "https://cdn.myanimelist.net/images/anime/1/2223.jpg",
+    "year": 2000,
+    "score": 6.38,
+    "type": "TV"
+  },
+  {
+    "id": 106,
+    "title": "Hana yori Dango",
+    "image": "https://cdn.myanimelist.net/images/anime/2/42871.jpg",
+    "year": 1996,
+    "score": 7.56,
+    "type": "TV"
+  },
+  {
+    "id": 107,
+    "title": "Ou Dorobou Jing",
+    "image": "https://cdn.myanimelist.net/images/anime/1961/92115.jpg",
+    "year": 2002,
+    "score": 7.17,
+    "type": "TV"
+  },
+  {
+    "id": 108,
+    "title": "Ou Dorobou Jing in Seventh Heaven",
+    "image": "https://cdn.myanimelist.net/images/anime/1304/140180.jpg",
+    "year": "Неизвестно",
+    "score": 7.23,
+    "type": "OVA"
+  },
+  {
+    "id": 109,
+    "title": "Bakuretsu Tenshi",
+    "image": "https://cdn.myanimelist.net/images/anime/10/22647.jpg",
+    "year": 2004,
+    "score": 6.77,
+    "type": "TV"
+  },
+  {
+    "id": 110,
+    "title": "Chuuka Ichiban!",
+    "image": "https://cdn.myanimelist.net/images/anime/6/75283.jpg",
+    "year": 1997,
+    "score": 7.59,
+    "type": "TV"
+  },
+  {
+    "id": 111,
+    "title": "Corrector Yui",
+    "image": "https://cdn.myanimelist.net/images/anime/1696/105659.jpg",
+    "year": 1999,
+    "score": 6.87,
+    "type": "TV"
+  },
+  {
+    "id": 112,
+    "title": "Chou Henshin Cosprayers",
+    "image": "https://cdn.myanimelist.net/images/anime/5/75236.jpg",
+    "year": 2004,
+    "score": 4.82,
+    "type": "TV"
+  },
+  {
+    "id": 113,
+    "title": "Uchuu no Stellvia",
+    "image": "https://cdn.myanimelist.net/images/anime/1587/134660.jpg",
+    "year": 2003,
+    "score": 7.32,
+    "type": "TV"
+  },
+  {
+    "id": 114,
+    "title": "Sakigake!! Cromartie Koukou",
+    "image": "https://cdn.myanimelist.net/images/anime/1782/130913.jpg",
+    "year": 2003,
+    "score": 7.88,
+    "type": "TV"
+  },
+  {
+    "id": 115,
+    "title": "Ijigen no Sekai El-Hazard",
+    "image": "https://cdn.myanimelist.net/images/anime/1843/139490.jpg",
+    "year": 1998,
+    "score": 6.77,
+    "type": "TV"
+  },
+  {
+    "id": 116,
+    "title": "Shinpi no Sekai El-Hazard (TV)",
+    "image": "https://cdn.myanimelist.net/images/anime/13/24439.jpg",
+    "year": 1995,
+    "score": 6.93,
+    "type": "TV"
+  },
+  {
+    "id": 117,
+    "title": "Shinpi no Sekai El-Hazard",
+    "image": "https://cdn.myanimelist.net/images/anime/1893/128632.jpg",
+    "year": "Неизвестно",
+    "score": 7.24,
+    "type": "OVA"
+  },
+  {
+    "id": 118,
+    "title": "Shinpi no Sekai El-Hazard Season 2",
+    "image": "https://cdn.myanimelist.net/images/anime/11/2796.jpg",
+    "year": "Неизвестно",
+    "score": 6.76,
+    "type": "OVA"
+  },
+  {
+    "id": 119,
+    "title": "Final Approach",
+    "image": "https://cdn.myanimelist.net/images/anime/11/14607.jpg",
+    "year": 2004,
+    "score": 6.5,
+    "type": "TV"
+  },
+  {
+    "id": 120,
+    "title": "Fruits Basket",
+    "image": "https://cdn.myanimelist.net/images/anime/4/75204.jpg",
+    "year": 2001,
+    "score": 7.69,
+    "type": "TV"
+  },
+  {
+    "id": 121,
+    "title": "Fullmetal Alchemist",
+    "image": "https://cdn.myanimelist.net/images/anime/10/75815.jpg",
+    "year": 2003,
+    "score": 8.11,
+    "type": "TV"
+  },
+  {
+    "id": 122,
+    "title": "Full Moon wo Sagashite",
+    "image": "https://cdn.myanimelist.net/images/anime/1900/99154.jpg",
+    "year": 2002,
+    "score": 7.93,
+    "type": "TV"
+  },
+  {
+    "id": 123,
+    "title": "Fushigi Yuugi",
+    "image": "https://cdn.myanimelist.net/images/anime/2/20140.jpg",
+    "year": 1995,
+    "score": 7.6,
+    "type": "TV"
+  },
+  {
+    "id": 124,
+    "title": "Fushigi Yuugi: Eikouden",
+    "image": "https://cdn.myanimelist.net/images/anime/11/67701.jpg",
+    "year": "Неизвестно",
+    "score": 6.78,
+    "type": "OVA"
+  },
+  {
+    "id": 125,
+    "title": "Futakoi",
+    "image": "https://cdn.myanimelist.net/images/anime/1498/145934.jpg",
+    "year": 2004,
+    "score": 6.41,
+    "type": "TV"
+  },
+  {
+    "id": 126,
+    "title": "Futakoi Alternative",
+    "image": "https://cdn.myanimelist.net/images/anime/6/16733.jpg",
+    "year": 2005,
+    "score": 6.83,
+    "type": "TV"
+  },
+  {
+    "id": 127,
+    "title": "Gate Keepers",
+    "image": "https://cdn.myanimelist.net/images/anime/12/15226.jpg",
+    "year": 2000,
+    "score": 6.9,
+    "type": "TV"
+  },
+  {
+    "id": 128,
+    "title": "Gate Keepers 21",
+    "image": "https://cdn.myanimelist.net/images/anime/6/75569.jpg",
+    "year": "Неизвестно",
+    "score": 6.73,
+    "type": "OVA"
+  },
+  {
+    "id": 129,
+    "title": "Gensoumaden Saiyuuki",
+    "image": "https://cdn.myanimelist.net/images/anime/11/75282.jpg",
+    "year": 2000,
+    "score": 7.53,
+    "type": "TV"
+  },
+  {
+    "id": 130,
+    "title": "Saiyuuki Reload",
+    "image": "https://cdn.myanimelist.net/images/anime/13/24719.jpg",
+    "year": 2003,
+    "score": 7.36,
+    "type": "TV"
+  },
+  {
+    "id": 131,
+    "title": "Saiyuuki Reload Gunlock",
+    "image": "https://cdn.myanimelist.net/images/anime/1348/134419.jpg",
+    "year": 2004,
+    "score": 7.37,
+    "type": "TV"
+  },
+  {
+    "id": 132,
+    "title": "GetBackers",
+    "image": "https://cdn.myanimelist.net/images/anime/1056/109721.jpg",
+    "year": 2002,
+    "score": 7.56,
+    "type": "TV"
+  },
+  {
+    "id": 133,
+    "title": "Green Green",
+    "image": "https://cdn.myanimelist.net/images/anime/7/75251.jpg",
+    "year": 2003,
+    "score": 6.12,
+    "type": "TV"
+  },
+  {
+    "id": 134,
+    "title": "Gunslinger Girl",
+    "image": "https://cdn.myanimelist.net/images/anime/5/3088.jpg",
+    "year": 2003,
+    "score": 7.38,
+    "type": "TV"
+  },
+  {
+    "id": 135,
+    "title": "Hikaru no Go",
+    "image": "https://cdn.myanimelist.net/images/anime/12/78317.jpg",
+    "year": 2001,
+    "score": 8.07,
+    "type": "TV"
+  },
+  {
+    "id": 136,
+    "title": "Hunter x Hunter",
+    "image": "https://cdn.myanimelist.net/images/anime/1305/132237.jpg",
+    "year": 1999,
+    "score": 8.43,
+    "type": "TV"
+  },
+  {
+    "id": 137,
+    "title": "Hunter x Hunter: Original Video Animation",
+    "image": "https://cdn.myanimelist.net/images/anime/1/137.jpg",
+    "year": "Неизвестно",
+    "score": 8.31,
+    "type": "OVA"
+  },
+  {
+    "id": 138,
+    "title": "Hunter x Hunter: Greed Island",
+    "image": "https://cdn.myanimelist.net/images/anime/1902/122320.jpg",
+    "year": "Неизвестно",
+    "score": 8.18,
+    "type": "OVA"
+  },
+  {
+    "id": 139,
+    "title": "Hunter x Hunter: Greed Island Final",
+    "image": "https://cdn.myanimelist.net/images/anime/1/139.jpg",
+    "year": "Неизвестно",
+    "score": 8.25,
+    "type": "OVA"
+  },
+  {
+    "id": 141,
+    "title": "Jinki:Extend",
+    "image": "https://cdn.myanimelist.net/images/anime/3/44792.jpg",
+    "year": 2005,
+    "score": 6.04,
+    "type": "TV"
+  },
+  {
+    "id": 142,
+    "title": "Kamikaze Kaitou Jeanne",
+    "image": "https://cdn.myanimelist.net/images/anime/5/20389.jpg",
+    "year": 1999,
+    "score": 7.47,
+    "type": "TV"
+  },
+  {
+    "id": 143,
+    "title": "Kannazuki no Miko",
+    "image": "https://cdn.myanimelist.net/images/anime/8/73955.jpg",
+    "year": 2004,
+    "score": 6.8,
+    "type": "TV"
+  },
+  {
+    "id": 144,
+    "title": "Kanon",
+    "image": "https://cdn.myanimelist.net/images/anime/1552/128388.jpg",
+    "year": 2002,
+    "score": 7.05,
+    "type": "TV"
+  },
+  {
+    "id": 145,
+    "title": "Kareshi Kanojo no Jijou",
+    "image": "https://cdn.myanimelist.net/images/anime/1222/108880.jpg",
+    "year": 1998,
+    "score": 7.59,
+    "type": "TV"
+  },
+  {
+    "id": 146,
+    "title": "Kono Minikuku mo Utsukushii Sekai",
+    "image": "https://cdn.myanimelist.net/images/anime/10/21035.jpg",
+    "year": 2004,
+    "score": 6.69,
+    "type": "TV"
+  },
+  {
+    "id": 147,
+    "title": "Kimi ga Nozomu Eien",
+    "image": "https://cdn.myanimelist.net/images/anime/5/10227.jpg",
+    "year": 2003,
+    "score": 7.16,
+    "type": "TV"
+  },
+  {
+    "id": 148,
+    "title": "Kita e.: Diamond Dust Drops",
+    "image": "https://cdn.myanimelist.net/images/anime/1488/132892.jpg",
+    "year": 2004,
+    "score": 6.55,
+    "type": "TV"
+  },
+  {
+    "id": 149,
+    "title": "Loveless",
+    "image": "https://cdn.myanimelist.net/images/anime/2/22947.jpg",
+    "year": 2005,
+    "score": 6.7,
+    "type": "TV"
+  },
+  {
+    "id": 150,
+    "title": "Blood+",
+    "image": "https://cdn.myanimelist.net/images/anime/10/10183.jpg",
+    "year": 2005,
+    "score": 7.6,
+    "type": "TV"
+  },
+  {
+    "id": 151,
+    "title": "Re: Cutie Honey",
+    "image": "https://cdn.myanimelist.net/images/anime/6/52103.jpg",
+    "year": "Неизвестно",
+    "score": 7.14,
+    "type": "OVA"
+  },
+  {
+    "id": 152,
+    "title": "Solty Rei",
+    "image": "https://cdn.myanimelist.net/images/anime/3/75582.jpg",
+    "year": 2005,
+    "score": 7.24,
+    "type": "TV"
+  },
+  {
+    "id": 153,
+    "title": "Juuni Kokuki",
+    "image": "https://cdn.myanimelist.net/images/anime/6/50859.jpg",
+    "year": 2002,
+    "score": 8.01,
+    "type": "TV"
+  },
+  {
+    "id": 154,
+    "title": "Shaman King",
+    "image": "https://cdn.myanimelist.net/images/anime/1722/99235.jpg",
+    "year": 2001,
+    "score": 7.73,
+    "type": "TV"
+  },
+  {
+    "id": 155,
+    "title": "X/1999",
+    "image": "https://cdn.myanimelist.net/images/anime/7/23579.jpg",
+    "year": "Неизвестно",
+    "score": 6.56,
+    "type": "Movie"
+  },
+  {
+    "id": 156,
+    "title": "X",
+    "image": "https://cdn.myanimelist.net/images/anime/8/17167.jpg",
+    "year": 2001,
+    "score": 7.38,
+    "type": "TV"
+  },
+  {
+    "id": 157,
+    "title": "Mahou Sensei Negima!",
+    "image": "https://cdn.myanimelist.net/images/anime/12/89535.jpg",
+    "year": 2005,
+    "score": 6.92,
+    "type": "TV"
+  },
+  {
+    "id": 158,
+    "title": "Maria-sama ga Miteru",
+    "image": "https://cdn.myanimelist.net/images/anime/1994/114208.jpg",
+    "year": 2004,
+    "score": 7.27,
+    "type": "TV"
+  },
+  {
+    "id": 159,
+    "title": "Boukyaku no Senritsu",
+    "image": "https://cdn.myanimelist.net/images/anime/9/52679.jpg",
+    "year": 2004,
+    "score": 6.25,
+    "type": "TV"
+  },
+  {
+    "id": 160,
+    "title": "Ima, Soko ni Iru Boku",
+    "image": "https://cdn.myanimelist.net/images/anime/1094/109008.jpg",
+    "year": 1999,
+    "score": 7.57,
+    "type": "TV"
+  },
+  {
+    "id": 161,
+    "title": "Peace Maker Kurogane",
+    "image": "https://cdn.myanimelist.net/images/anime/10/77408.jpg",
+    "year": 2003,
+    "score": 7.28,
+    "type": "TV"
+  },
+  {
+    "id": 162,
+    "title": "Pita Ten",
+    "image": "https://cdn.myanimelist.net/images/anime/7/25205.jpg",
+    "year": 2002,
+    "score": 6.92,
+    "type": "TV"
+  },
+  {
+    "id": 163,
+    "title": "Power Stone",
+    "image": "https://cdn.myanimelist.net/images/anime/1110/98247.jpg",
+    "year": 1999,
+    "score": 6.46,
+    "type": "TV"
+  },
+  {
+    "id": 164,
+    "title": "Mononoke Hime",
+    "image": "https://cdn.myanimelist.net/images/anime/1355/147277.jpg",
+    "year": "Неизвестно",
+    "score": 8.67,
+    "type": "Movie"
+  },
+  {
+    "id": 165,
+    "title": "RahXephon",
+    "image": "https://cdn.myanimelist.net/images/anime/13/75168.jpg",
+    "year": 2002,
+    "score": 7.37,
+    "type": "TV"
+  },
+  {
+    "id": 166,
+    "title": "Samurai 7",
+    "image": "https://cdn.myanimelist.net/images/anime/1190/95421.jpg",
+    "year": 2004,
+    "score": 7.43,
+    "type": "TV"
+  },
+  {
+    "id": 167,
+    "title": "Scrapped Princess",
+    "image": "https://cdn.myanimelist.net/images/anime/1238/94717.jpg",
+    "year": 2003,
+    "score": 7.36,
+    "type": "TV"
+  },
+  {
+    "id": 168,
+    "title": "s.CRY.ed",
+    "image": "https://cdn.myanimelist.net/images/anime/1181/138453.jpg",
+    "year": 2001,
+    "score": 7.35,
+    "type": "TV"
+  },
+  {
+    "id": 169,
+    "title": "Shingetsutan Tsukihime",
+    "image": "https://cdn.myanimelist.net/images/anime/12/20669.jpg",
+    "year": 2003,
+    "score": 6.78,
+    "type": "TV"
+  },
+  {
+    "id": 170,
+    "title": "Slam Dunk",
+    "image": "https://cdn.myanimelist.net/images/anime/12/86890.jpg",
+    "year": 1993,
+    "score": 8.55,
+    "type": "TV"
+  },
+  {
+    "id": 171,
+    "title": "Strange Dawn",
+    "image": "https://cdn.myanimelist.net/images/anime/1313/146208.jpg",
+    "year": 2000,
+    "score": 6.24,
+    "type": "TV"
+  },
+  {
+    "id": 173,
+    "title": "Tactics",
+    "image": "https://cdn.myanimelist.net/images/anime/8/37549.jpg",
+    "year": 2004,
+    "score": 7.18,
+    "type": "TV"
+  },
+  {
+    "id": 174,
+    "title": "Tenjou Tenge",
+    "image": "https://cdn.myanimelist.net/images/anime/1507/101835.jpg",
+    "year": 2004,
+    "score": 6.86,
+    "type": "TV"
+  },
+  {
+    "id": 175,
+    "title": "Tokyo Underground",
+    "image": "https://cdn.myanimelist.net/images/anime/9/21036.jpg",
+    "year": 2002,
+    "score": 6.58,
+    "type": "TV"
+  },
+  {
+    "id": 176,
+    "title": "Triangle Heart: Sweet Songs Forever",
+    "image": "https://cdn.myanimelist.net/images/anime/7/17439.jpg",
+    "year": "Неизвестно",
+    "score": 6.09,
+    "type": "OVA"
+  },
+  {
+    "id": 177,
+    "title": "Tsubasa Chronicle",
+    "image": "https://cdn.myanimelist.net/images/anime/9/6555.jpg",
+    "year": 2005,
+    "score": 7.51,
+    "type": "TV"
+  },
+  {
+    "id": 178,
+    "title": "Ultra Maniac",
+    "image": "https://cdn.myanimelist.net/images/anime/8/53571.jpg",
+    "year": 2003,
+    "score": 7.15,
+    "type": "TV"
+  },
+  {
+    "id": 179,
+    "title": "Ultra Maniac OVA",
+    "image": "https://cdn.myanimelist.net/images/anime/2/3132.jpg",
+    "year": "Неизвестно",
+    "score": 6.61,
+    "type": "OVA"
+  },
+  {
+    "id": 180,
+    "title": "Vandread",
+    "image": "https://cdn.myanimelist.net/images/anime/5/75446.jpg",
+    "year": 2000,
+    "score": 7.15,
+    "type": "TV"
+  },
+  {
+    "id": 181,
+    "title": "Vandread: The Second Stage",
+    "image": "https://cdn.myanimelist.net/images/anime/4/75447.jpg",
+    "year": 2001,
+    "score": 7.37,
+    "type": "TV"
+  },
+  {
+    "id": 182,
+    "title": "Tenkuu no Escaflowne",
+    "image": "https://cdn.myanimelist.net/images/anime/5/30689.jpg",
+    "year": 1996,
+    "score": 7.65,
+    "type": "TV"
+  },
+  {
+    "id": 183,
+    "title": "Whistle!",
+    "image": "https://cdn.myanimelist.net/images/anime/8/17885.jpg",
+    "year": 2002,
+    "score": 7.35,
+    "type": "TV"
+  },
+  {
+    "id": 184,
+    "title": "Xenosaga The Animation",
+    "image": "https://cdn.myanimelist.net/images/anime/3/75162.jpg",
+    "year": 2005,
+    "score": 6.32,
+    "type": "TV"
+  },
+  {
+    "id": 185,
+    "title": "Initial D First Stage",
+    "image": "https://cdn.myanimelist.net/images/anime/1384/127972.jpg",
+    "year": 1998,
+    "score": 8.36,
+    "type": "TV"
+  },
+  {
+    "id": 186,
+    "title": "Initial D Second Stage",
+    "image": "https://cdn.myanimelist.net/images/anime/8/12750.jpg",
+    "year": 1999,
+    "score": 8.19,
+    "type": "TV"
+  },
+  {
+    "id": 187,
+    "title": "Initial D Third Stage",
+    "image": "https://cdn.myanimelist.net/images/anime/13/40397.jpg",
+    "year": "Неизвестно",
+    "score": 7.91,
+    "type": "Movie"
+  },
+  {
+    "id": 188,
+    "title": "Gosenzo Sane",
+    "image": "https://cdn.myanimelist.net/images/anime/13/78241.jpg",
+    "year": "Неизвестно",
+    "score": 6.14,
+    "type": "OVA"
+  },
+  {
+    "id": 189,
+    "title": "Love Hina",
+    "image": "https://cdn.myanimelist.net/images/anime/1153/99366.jpg",
+    "year": 2000,
+    "score": 7.09,
+    "type": "TV"
+  },
+  {
+    "id": 190,
+    "title": "Love Hina Again",
+    "image": "https://cdn.myanimelist.net/images/anime/3/10289.jpg",
+    "year": "Неизвестно",
+    "score": 7.2,
+    "type": "OVA"
+  },
+  {
+    "id": 191,
+    "title": "Love Hina Christmas Special: Silent Eve",
+    "image": "https://cdn.myanimelist.net/images/anime/11/82467.jpg",
+    "year": "Неизвестно",
+    "score": 7.3,
+    "type": "TV Special"
+  },
+  {
+    "id": 192,
+    "title": "Love Hina Haru Special: Kimi Sakura Chiru Nakare!!",
+    "image": "https://cdn.myanimelist.net/images/anime/12/82632.jpg",
+    "year": "Неизвестно",
+    "score": 7.17,
+    "type": "TV Special"
+  },
+  {
+    "id": 193,
+    "title": "Maburaho",
+    "image": "https://cdn.myanimelist.net/images/anime/9/79204.jpg",
+    "year": 2003,
+    "score": 6.72,
+    "type": "TV"
+  },
+  {
+    "id": 194,
+    "title": "Macross Zero",
+    "image": "https://cdn.myanimelist.net/images/anime/12/76289.jpg",
+    "year": "Неизвестно",
+    "score": 7.48,
+    "type": "OVA"
+  },
+  {
+    "id": 195,
+    "title": "Onegai☆Teacher",
+    "image": "https://cdn.myanimelist.net/images/anime/1371/138517.jpg",
+    "year": 2002,
+    "score": 7.09,
+    "type": "TV"
+  },
+  {
+    "id": 196,
+    "title": "Onegai☆Twins",
+    "image": "https://cdn.myanimelist.net/images/anime/1621/100229.jpg",
+    "year": 2003,
+    "score": 6.8,
+    "type": "TV"
+  },
+  {
+    "id": 197,
+    "title": "Rizelmine",
+    "image": "https://cdn.myanimelist.net/images/anime/1575/153253.jpg",
+    "year": 2002,
+    "score": 6.49,
+    "type": "TV"
+  },
+  {
+    "id": 198,
+    "title": "Speed Grapher",
+    "image": "https://cdn.myanimelist.net/images/anime/13/12343.jpg",
+    "year": 2005,
+    "score": 7.29,
+    "type": "TV"
+  },
+  {
+    "id": 199,
+    "title": "Sen to Chihiro no Kamikakushi",
+    "image": "https://cdn.myanimelist.net/images/anime/6/79597.jpg",
+    "year": "Неизвестно",
+    "score": 8.77,
+    "type": "Movie"
+  },
+  {
+    "id": 200,
+    "title": "Tenshi na Konamaiki",
+    "image": "https://cdn.myanimelist.net/images/anime/1644/131230.jpg",
+    "year": 2002,
+    "score": 7.41,
+    "type": "TV"
+  },
+  {
+    "id": 201,
+    "title": "Video Girl Ai",
+    "image": "https://cdn.myanimelist.net/images/anime/2/22130.jpg",
+    "year": "Неизвестно",
+    "score": 7.19,
+    "type": "OVA"
+  },
+  {
+    "id": 202,
+    "title": "Wolf's Rain",
+    "image": "https://cdn.myanimelist.net/images/anime/5/59403.jpg",
+    "year": 2003,
+    "score": 7.79,
+    "type": "TV"
+  },
+  {
+    "id": 203,
+    "title": "Words Worth",
+    "image": "https://cdn.myanimelist.net/images/anime/12/6030.jpg",
+    "year": "Неизвестно",
+    "score": 6.72,
+    "type": "OVA"
+  },
+  {
+    "id": 204,
+    "title": "Yumeria",
+    "image": "https://cdn.myanimelist.net/images/anime/1135/128536.jpg",
+    "year": 2004,
+    "score": 6.05,
+    "type": "TV"
+  },
+  {
+    "id": 205,
+    "title": "Samurai Champloo",
+    "image": "https://cdn.myanimelist.net/images/anime/1370/135212.jpg",
+    "year": 2004,
+    "score": 8.52,
+    "type": "TV"
+  },
+  {
+    "id": 206,
+    "title": "Lodoss-tou Senki: Eiyuu Kishi Den",
+    "image": "https://cdn.myanimelist.net/images/anime/1065/92495.jpg",
+    "year": 1998,
+    "score": 7.11,
+    "type": "TV"
+  },
+  {
+    "id": 207,
+    "title": "Lodoss-tou Senki",
+    "image": "https://cdn.myanimelist.net/images/anime/1644/92493.jpg",
+    "year": "Неизвестно",
+    "score": 7.32,
+    "type": "OVA"
+  },
+  {
+    "id": 208,
+    "title": "R.O.D: Read or Die",
+    "image": "https://cdn.myanimelist.net/images/anime/1824/98849.jpg",
+    "year": "Неизвестно",
+    "score": 7.61,
+    "type": "OVA"
+  },
+  {
+    "id": 209,
+    "title": "R.O.D: The TV",
+    "image": "https://cdn.myanimelist.net/images/anime/3/73350.jpg",
+    "year": 2003,
+    "score": 7.52,
+    "type": "TV"
+  },
+  {
+    "id": 210,
+    "title": "Ranma ½",
+    "image": "https://cdn.myanimelist.net/images/anime/13/6441.jpg",
+    "year": 1989,
+    "score": 7.77,
+    "type": "TV"
+  },
+  {
+    "id": 211,
+    "title": "Pure Mail",
+    "image": "https://cdn.myanimelist.net/images/anime/1518/112232.jpg",
+    "year": "Неизвестно",
+    "score": 6.18,
+    "type": "OVA"
+  },
+  {
+    "id": 212,
+    "title": "Project A-Ko",
+    "image": "https://cdn.myanimelist.net/images/anime/2/58391.jpg",
+    "year": "Неизвестно",
+    "score": 6.85,
+    "type": "Movie"
+  },
+  {
+    "id": 213,
+    "title": "Pia Carrot e Youkoso!!",
+    "image": "https://cdn.myanimelist.net/images/anime/1111/116093.jpg",
+    "year": "Неизвестно",
+    "score": 5.96,
+    "type": "OVA"
+  },
+  {
+    "id": 214,
+    "title": "Pia Carrot e Youkoso!! 2",
+    "image": "https://cdn.myanimelist.net/images/anime/1610/116094.jpg",
+    "year": "Неизвестно",
+    "score": 6.1,
+    "type": "OVA"
+  },
+  {
+    "id": 215,
+    "title": "Pia Carrot e Youkoso!! 2 DX",
+    "image": "https://cdn.myanimelist.net/images/anime/11/50781.jpg",
+    "year": "Неизвестно",
+    "score": 6.19,
+    "type": "OVA"
+  },
+  {
+    "id": 216,
+    "title": "Pia Carrot e Youkoso!!: Sayaka no Koi Monogatari",
+    "image": "https://cdn.myanimelist.net/images/anime/1860/116096.jpg",
+    "year": "Неизвестно",
+    "score": 5.82,
+    "type": "Movie"
+  },
+  {
+    "id": 217,
+    "title": "Shin Angel",
+    "image": "https://cdn.myanimelist.net/images/anime/1268/119710.jpg",
+    "year": "Неизвестно",
+    "score": 6.27,
+    "type": "OVA"
+  },
+  {
+    "id": 218,
+    "title": "Kidou Senkan Nadesico",
+    "image": "https://cdn.myanimelist.net/images/anime/3/53955.jpg",
+    "year": 1996,
+    "score": 7.49,
+    "type": "TV"
+  },
+  {
+    "id": 219,
+    "title": "Kidou Senkan Nadesico: The Prince of Darkness",
+    "image": "https://cdn.myanimelist.net/images/anime/10/51253.jpg",
+    "year": "Неизвестно",
+    "score": 6.72,
+    "type": "Movie"
+  },
+  {
+    "id": 220,
+    "title": "Kuro no Danshou",
+    "image": "https://cdn.myanimelist.net/images/anime/10/29841.jpg",
+    "year": "Неизвестно",
+    "score": 5.65,
+    "type": "OVA"
+  },
+  {
+    "id": 221,
+    "title": "Mezzo Forte",
+    "image": "https://cdn.myanimelist.net/images/anime/6/37391.jpg",
+    "year": "Неизвестно",
+    "score": 6.62,
+    "type": "OVA"
+  },
+  {
+    "id": 222,
+    "title": "Mezzo DSA",
+    "image": "https://cdn.myanimelist.net/images/anime/9/3235.jpg",
+    "year": 2004,
+    "score": 6.61,
+    "type": "TV"
+  },
+  {
+    "id": 223,
+    "title": "Dragon Ball",
+    "image": "https://cdn.myanimelist.net/images/anime/1887/92364.jpg",
+    "year": 1986,
+    "score": 7.98,
+    "type": "TV"
+  },
+  {
+    "id": 225,
+    "title": "Dragon Ball GT",
+    "image": "https://cdn.myanimelist.net/images/anime/1262/93119.jpg",
+    "year": 1996,
+    "score": 6.51,
+    "type": "TV"
+  },
+  {
+    "id": 226,
+    "title": "Elfen Lied",
+    "image": "https://cdn.myanimelist.net/images/anime/1780/121555.jpg",
+    "year": 2004,
+    "score": 7.46,
+    "type": "TV"
+  },
+  {
+    "id": 227,
+    "title": "FLCL",
+    "image": "https://cdn.myanimelist.net/images/anime/7/77356.jpg",
+    "year": "Неизвестно",
+    "score": 8.04,
+    "type": "OVA"
+  },
+  {
+    "id": 228,
+    "title": "Jigoku Shoujo",
+    "image": "https://cdn.myanimelist.net/images/anime/4/86907.jpg",
+    "year": 2005,
+    "score": 7.6,
+    "type": "TV"
+  },
+  {
+    "id": 229,
+    "title": "Ninin ga Shinobuden",
+    "image": "https://cdn.myanimelist.net/images/anime/8/6591.jpg",
+    "year": 2004,
+    "score": 6.87,
+    "type": "TV"
+  },
+  {
+    "id": 230,
+    "title": "Air Master",
+    "image": "https://cdn.myanimelist.net/images/anime/2/21019.jpg",
+    "year": 2003,
+    "score": 6.94,
+    "type": "TV"
+  },
+  {
+    "id": 231,
+    "title": "Asagiri no Miko",
+    "image": "https://cdn.myanimelist.net/images/anime/3/75196.jpg",
+    "year": 2002,
+    "score": 6.1,
+    "type": "TV"
+  },
+  {
+    "id": 232,
+    "title": "Cardcaptor Sakura",
+    "image": "https://cdn.myanimelist.net/images/anime/8/60781.jpg",
+    "year": 1998,
+    "score": 8.18,
+    "type": "TV"
+  },
+  {
+    "id": 233,
+    "title": "Daa! Daa! Daa!",
+    "image": "https://cdn.myanimelist.net/images/anime/3/21166.jpg",
+    "year": 2000,
+    "score": 7.63,
+    "type": "TV"
+  },
+  {
+    "id": 234,
+    "title": "Dan Doh!!",
+    "image": "https://cdn.myanimelist.net/images/anime/3/15231.jpg",
+    "year": 2004,
+    "score": 6.63,
+    "type": "TV"
+  },
+  {
+    "id": 235,
+    "title": "Meitantei Conan",
+    "image": "https://cdn.myanimelist.net/images/anime/7/75199.jpg",
+    "year": 1996,
+    "score": 8.18,
+    "type": "TV"
+  },
+  {
+    "id": 236,
+    "title": "E's Otherwise",
+    "image": "https://cdn.myanimelist.net/images/anime/2/6260.jpg",
+    "year": 2003,
+    "score": 6.57,
+    "type": "TV"
+  },
+  {
+    "id": 237,
+    "title": "Koukyoushihen Eureka Seven",
+    "image": "https://cdn.myanimelist.net/images/anime/12/34443.jpg",
+    "year": 2005,
+    "score": 8.05,
+    "type": "TV"
+  },
+  {
+    "id": 238,
+    "title": "Rekka no Honoo",
+    "image": "https://cdn.myanimelist.net/images/anime/1646/113504.jpg",
+    "year": 1997,
+    "score": 7.33,
+    "type": "TV"
+  },
+  {
+    "id": 239,
+    "title": "Gankutsuou",
+    "image": "https://cdn.myanimelist.net/images/anime/1910/138560.jpg",
+    "year": 2004,
+    "score": 8.11,
+    "type": "TV"
+  },
+  {
+    "id": 240,
+    "title": "Genshiken",
+    "image": "https://cdn.myanimelist.net/images/anime/1890/94707.jpg",
+    "year": 2004,
+    "score": 7.63,
+    "type": "TV"
+  },
+  {
+    "id": 241,
+    "title": "Girls Bravo: First Season",
+    "image": "https://cdn.myanimelist.net/images/anime/12/48027.jpg",
+    "year": 2004,
+    "score": 6.35,
+    "type": "TV"
+  },
+  {
+    "id": 242,
+    "title": "Gokusen",
+    "image": "https://cdn.myanimelist.net/images/anime/6/25273.jpg",
+    "year": 2004,
+    "score": 7.42,
+    "type": "TV"
+  },
+  {
+    "id": 243,
+    "title": "Gravitation",
+    "image": "https://cdn.myanimelist.net/images/anime/4/21856.jpg",
+    "year": 2000,
+    "score": 6.9,
+    "type": "TV"
+  },
+  {
+    "id": 244,
+    "title": "Agatha Christie no Meitantei Poirot to Marple",
+    "image": "https://cdn.myanimelist.net/images/anime/6/3149.jpg",
+    "year": 2004,
+    "score": 6.88,
+    "type": "TV"
+  },
+  {
+    "id": 245,
+    "title": "Great Teacher Onizuka",
+    "image": "https://cdn.myanimelist.net/images/anime/13/11460.jpg",
+    "year": 1999,
+    "score": 8.68,
+    "type": "TV"
+  },
+  {
+    "id": 246,
+    "title": "Groove Adventure Rave",
+    "image": "https://cdn.myanimelist.net/images/anime/9/20134.jpg",
+    "year": 2001,
+    "score": 7.2,
+    "type": "TV"
+  },
+  {
+    "id": 247,
+    "title": "Harukanaru Toki no Naka de: Hachiyou Shou",
+    "image": "https://cdn.myanimelist.net/images/anime/7/7227.jpg",
+    "year": 2004,
+    "score": 6.99,
+    "type": "TV"
+  },
+  {
+    "id": 248,
+    "title": "Ichigo 100%",
+    "image": "https://cdn.myanimelist.net/images/anime/1157/132580.jpg",
+    "year": 2005,
+    "score": 6.61,
+    "type": "TV"
+  },
+  {
+    "id": 249,
+    "title": "InuYasha",
+    "image": "https://cdn.myanimelist.net/images/anime/1589/95329.jpg",
+    "year": 2000,
+    "score": 7.87,
+    "type": "TV"
+  },
+  {
+    "id": 250,
+    "title": "Konjiki no Gash Bell!!",
+    "image": "https://cdn.myanimelist.net/images/anime/1151/125951.jpg",
+    "year": 2003,
+    "score": 7.55,
+    "type": "TV"
+  },
+  {
+    "id": 251,
+    "title": "Kyou kara Maou!",
+    "image": "https://cdn.myanimelist.net/images/anime/11/75544.jpg",
+    "year": 2004,
+    "score": 7.61,
+    "type": "TV"
+  },
+  {
+    "id": 252,
+    "title": "Madlax",
+    "image": "https://cdn.myanimelist.net/images/anime/12/57237.jpg",
+    "year": 2004,
+    "score": 7.01,
+    "type": "TV"
+  },
+  {
+    "id": 253,
+    "title": "Jungle wa Itsumo Hare nochi Guu",
+    "image": "https://cdn.myanimelist.net/images/anime/10/24555.jpg",
+    "year": 2001,
+    "score": 7.8,
+    "type": "TV"
+  },
+  {
+    "id": 254,
+    "title": "Jungle wa Itsumo Hare nochi Guu Deluxe",
+    "image": "https://cdn.myanimelist.net/images/anime/3/10306.jpg",
+    "year": "Неизвестно",
+    "score": 7.78,
+    "type": "OVA"
+  },
+  {
+    "id": 255,
+    "title": "Jungle wa Itsumo Hare nochi Guu Final",
+    "image": "https://cdn.myanimelist.net/images/anime/6/14520.jpg",
+    "year": "Неизвестно",
+    "score": 7.6,
+    "type": "OVA"
+  },
+  {
+    "id": 256,
+    "title": "Hoshi no Koe",
+    "image": "https://cdn.myanimelist.net/images/anime/1980/112997.jpg",
+    "year": "Неизвестно",
+    "score": 7.08,
+    "type": "OVA"
+  },
+  {
+    "id": 257,
+    "title": "Ikkitousen",
+    "image": "https://cdn.myanimelist.net/images/anime/1097/133583.jpg",
+    "year": 2003,
+    "score": 6.37,
+    "type": "TV"
+  },
+  {
+    "id": 258,
+    "title": "Hitsuji no Uta",
+    "image": "https://cdn.myanimelist.net/images/anime/7/18066.jpg",
+    "year": "Неизвестно",
+    "score": 6.11,
+    "type": "OVA"
+  },
+  {
+    "id": 259,
+    "title": "Happy☆Lesson",
+    "image": "https://cdn.myanimelist.net/images/anime/6/15349.jpg",
+    "year": "Неизвестно",
+    "score": 6.58,
+    "type": "OVA"
+  },
+  {
+    "id": 260,
+    "title": "Happy☆Lesson (TV)",
+    "image": "https://cdn.myanimelist.net/images/anime/3/75576.jpg",
+    "year": 2002,
+    "score": 6.6,
+    "type": "TV"
+  },
+  {
+    "id": 261,
+    "title": "Happy☆Lesson Advance",
+    "image": "https://cdn.myanimelist.net/images/anime/7/75575.jpg",
+    "year": 2003,
+    "score": 6.76,
+    "type": "TV"
+  },
+  {
+    "id": 262,
+    "title": "Happy☆Lesson The Final",
+    "image": "https://cdn.myanimelist.net/images/anime/11/75578.jpg",
+    "year": "Неизвестно",
+    "score": 6.76,
+    "type": "OVA"
+  },
+  {
+    "id": 263,
+    "title": "Hajime no Ippo",
+    "image": "https://cdn.myanimelist.net/images/anime/4/86334.jpg",
+    "year": 2000,
+    "score": 8.78,
+    "type": "TV"
+  },
+  {
+    "id": 264,
+    "title": "Hajime no Ippo: Champion Road",
+    "image": "https://cdn.myanimelist.net/images/anime/1521/137978.jpg",
+    "year": "Неизвестно",
+    "score": 8.25,
+    "type": "TV Special"
+  },
+  {
+    "id": 265,
+    "title": "Hajime no Ippo: Mashiba vs. Kimura",
+    "image": "https://cdn.myanimelist.net/images/anime/4/64737.jpg",
+    "year": "Неизвестно",
+    "score": 8.25,
+    "type": "OVA"
+  },
+  {
+    "id": 266,
+    "title": "Gunparade March: Arata Naru Kougunka",
+    "image": "https://cdn.myanimelist.net/images/anime/13/75520.jpg",
+    "year": 2003,
+    "score": 6.69,
+    "type": "TV"
+  },
+  {
+    "id": 267,
+    "title": "Gungrave",
+    "image": "https://cdn.myanimelist.net/images/anime/11/75724.jpg",
+    "year": 2003,
+    "score": 7.81,
+    "type": "TV"
+  },
+  {
+    "id": 268,
+    "title": "Golden Boy",
+    "image": "https://cdn.myanimelist.net/images/anime/3/62867.jpg",
+    "year": "Неизвестно",
+    "score": 8.04,
+    "type": "OVA"
+  },
+  {
+    "id": 269,
+    "title": "Bleach",
+    "image": "https://cdn.myanimelist.net/images/anime/1541/147774.jpg",
+    "year": 2004,
+    "score": 7.98,
+    "type": "TV"
+  },
+  {
+    "id": 270,
+    "title": "Hellsing",
+    "image": "https://cdn.myanimelist.net/images/anime/10/19956.jpg",
+    "year": 2001,
+    "score": 7.5,
+    "type": "TV"
+  },
+  {
+    "id": 271,
+    "title": "Gad Guard",
+    "image": "https://cdn.myanimelist.net/images/anime/5/12863.jpg",
+    "year": 2003,
+    "score": 6.63,
+    "type": "TV"
+  },
+  {
+    "id": 272,
+    "title": "Noir",
+    "image": "https://cdn.myanimelist.net/images/anime/1054/96577.jpg",
+    "year": 2001,
+    "score": 7.27,
+    "type": "TV"
+  },
+  {
+    "id": 273,
+    "title": "Mahoutsukai ni Taisetsu na Koto",
+    "image": "https://cdn.myanimelist.net/images/anime/11/18931.jpg",
+    "year": 2003,
+    "score": 6.68,
+    "type": "TV"
+  },
+  {
+    "id": 274,
+    "title": "Kiddy Grade",
+    "image": "https://cdn.myanimelist.net/images/anime/3/73995.jpg",
+    "year": 2002,
+    "score": 7.16,
+    "type": "TV"
+  },
+  {
+    "id": 275,
+    "title": "Love♥Love?",
+    "image": "https://cdn.myanimelist.net/images/anime/1064/149848.jpg",
+    "year": 2004,
+    "score": 5.83,
+    "type": "TV"
+  },
+  {
+    "id": 276,
+    "title": "Mahoromatic: Automatic Maiden",
+    "image": "https://cdn.myanimelist.net/images/anime/13/23051.jpg",
+    "year": 2001,
+    "score": 7.13,
+    "type": "TV"
+  },
+  {
+    "id": 277,
+    "title": "Mahoromatic: Motto Utsukushii Mono",
+    "image": "https://cdn.myanimelist.net/images/anime/1367/98136.jpg",
+    "year": 2002,
+    "score": 7.12,
+    "type": "TV"
+  },
+  {
+    "id": 278,
+    "title": "Viewtiful Joe",
+    "image": "https://cdn.myanimelist.net/images/anime/1/278.jpg",
+    "year": 2004,
+    "score": 6.76,
+    "type": "TV"
+  },
+  {
+    "id": 279,
+    "title": "Kyougoku Natsuhiko: Kousetsu Hyaku Monogatari",
+    "image": "https://cdn.myanimelist.net/images/anime/2/30681.jpg",
+    "year": 2003,
+    "score": 7.07,
+    "type": "TV"
+  },
+  {
+    "id": 280,
+    "title": "Animal Yokochou",
+    "image": "https://cdn.myanimelist.net/images/anime/1393/147234.jpg",
+    "year": 2005,
+    "score": 7.02,
+    "type": "TV"
+  },
+  {
+    "id": 281,
+    "title": "Akane Maniax",
+    "image": "https://cdn.myanimelist.net/images/anime/6/5237.jpg",
+    "year": "Неизвестно",
+    "score": 5.72,
+    "type": "OVA"
+  },
+  {
+    "id": 282,
+    "title": "Angel Heart",
+    "image": "https://cdn.myanimelist.net/images/anime/1399/135545.jpg",
+    "year": 2005,
+    "score": 7.24,
+    "type": "TV"
+  },
+  {
+    "id": 283,
+    "title": "Akage no Anne",
+    "image": "https://cdn.myanimelist.net/images/anime/1365/115824.jpg",
+    "year": 1979,
+    "score": 7.85,
+    "type": "TV"
+  },
+  {
+    "id": 284,
+    "title": "Area 88 (TV)",
+    "image": "https://cdn.myanimelist.net/images/anime/9/75571.jpg",
+    "year": 2004,
+    "score": 6.98,
+    "type": "TV"
+  },
+  {
+    "id": 285,
+    "title": "Argento Soma",
+    "image": "https://cdn.myanimelist.net/images/anime/8/9440.jpg",
+    "year": 2000,
+    "score": 6.74,
+    "type": "TV"
+  },
+  {
+    "id": 286,
+    "title": "B'T X",
+    "image": "https://cdn.myanimelist.net/images/anime/1900/139246.jpg",
+    "year": 1996,
+    "score": 7.01,
+    "type": "TV"
+  },
+  {
+    "id": 287,
+    "title": "Grappler Baki (TV)",
+    "image": "https://cdn.myanimelist.net/images/anime/1782/128917.jpg",
+    "year": 2001,
+    "score": 7.45,
+    "type": "TV"
+  },
+  {
+    "id": 288,
+    "title": "Bakuten Shoot Beyblade",
+    "image": "https://cdn.myanimelist.net/images/anime/1429/127983.jpg",
+    "year": 2001,
+    "score": 6.8,
+    "type": "TV"
+  },
+  {
+    "id": 289,
+    "title": "Comic Party",
+    "image": "https://cdn.myanimelist.net/images/anime/1809/130426.jpg",
+    "year": 2001,
+    "score": 6.56,
+    "type": "TV"
+  },
+  {
+    "id": 290,
+    "title": "Seikai no Monshou",
+    "image": "https://cdn.myanimelist.net/images/anime/1585/99289.jpg",
+    "year": 1999,
+    "score": 7.62,
+    "type": "TV"
+  },
+  {
+    "id": 291,
+    "title": "D.C.S.S: Da Capo Second Season",
+    "image": "https://cdn.myanimelist.net/images/anime/8/73937.jpg",
+    "year": 2005,
+    "score": 6.92,
+    "type": "TV"
+  },
+  {
+    "id": 292,
+    "title": "Dear Boys",
+    "image": "https://cdn.myanimelist.net/images/anime/1141/109328.jpg",
+    "year": 2003,
+    "score": 6.76,
+    "type": "TV"
+  },
+  {
+    "id": 293,
+    "title": "Di Gi Charat",
+    "image": "https://cdn.myanimelist.net/images/anime/1610/152129.jpg",
+    "year": 1999,
+    "score": 6.83,
+    "type": "TV"
+  },
+  {
+    "id": 294,
+    "title": "Divergence Eve",
+    "image": "https://cdn.myanimelist.net/images/anime/7/3570.jpg",
+    "year": 2003,
+    "score": 5.9,
+    "type": "TV"
+  },
+  {
+    "id": 295,
+    "title": "Divergence Eve 2: Misaki Chronicles",
+    "image": "https://cdn.myanimelist.net/images/anime/1320/98811.jpg",
+    "year": 2004,
+    "score": 6.28,
+    "type": "TV"
+  },
+  {
+    "id": 296,
+    "title": "Dragon Drive",
+    "image": "https://cdn.myanimelist.net/images/anime/1/2214.jpg",
+    "year": 2002,
+    "score": 6.68,
+    "type": "TV"
+  },
+  {
+    "id": 297,
+    "title": "Grenadier: Hohoemi no Senshi",
+    "image": "https://cdn.myanimelist.net/images/anime/1691/114822.jpg",
+    "year": 2004,
+    "score": 6.67,
+    "type": "TV"
+  },
+  {
+    "id": 298,
+    "title": ".hack//Tasogare no Udewa Densetsu",
+    "image": "https://cdn.myanimelist.net/images/anime/4/78321.jpg",
+    "year": 2003,
+    "score": 6.55,
+    "type": "TV"
+  },
+  {
+    "id": 299,
+    "title": ".hack//Liminality",
+    "image": "https://cdn.myanimelist.net/images/anime/7/23079.jpg",
+    "year": "Неизвестно",
+    "score": 6.58,
+    "type": "OVA"
+  },
+  {
+    "id": 300,
+    "title": "3x3 Eyes",
+    "image": "https://cdn.myanimelist.net/images/anime/4/26940.jpg",
+    "year": "Неизвестно",
+    "score": 6.7,
+    "type": "OVA"
+  },
+  {
+    "id": 301,
+    "title": "Cinderella Boy",
+    "image": "https://cdn.myanimelist.net/images/anime/1029/147665.jpg",
+    "year": 2003,
+    "score": 6.32,
+    "type": "TV"
+  },
+  {
+    "id": 302,
+    "title": "Mirai Shounen Conan",
+    "image": "https://cdn.myanimelist.net/images/anime/6/17529.jpg",
+    "year": 1978,
+    "score": 8.09,
+    "type": "TV"
+  },
+  {
+    "id": 303,
+    "title": "Aa! Megami-sama!: Chichaitte Koto wa Benri da ne",
+    "image": "https://cdn.myanimelist.net/images/anime/1/303.jpg",
+    "year": 1998,
+    "score": 6.87,
+    "type": "TV"
+  },
+  {
+    "id": 304,
+    "title": "Aa! Megami-sama! Movie",
+    "image": "https://cdn.myanimelist.net/images/anime/5/71211.jpg",
+    "year": "Неизвестно",
+    "score": 7.53,
+    "type": "Movie"
+  },
+  {
+    "id": 305,
+    "title": "Abashiri Ikka",
+    "image": "https://cdn.myanimelist.net/images/anime/1492/94195.jpg",
+    "year": "Неизвестно",
+    "score": 5.27,
+    "type": "OVA"
+  },
+  {
+    "id": 306,
+    "title": "Abenobashi Mahou☆Shoutengai",
+    "image": "https://cdn.myanimelist.net/images/anime/1350/113655.jpg",
+    "year": 2002,
+    "score": 7.21,
+    "type": "TV"
+  },
+  {
+    "id": 307,
+    "title": "Kerokko Demetan",
+    "image": "https://cdn.myanimelist.net/images/anime/1807/108565.jpg",
+    "year": 1973,
+    "score": 6.05,
+    "type": "TV"
+  },
+  {
+    "id": 308,
+    "title": "Zettai Shounen",
+    "image": "https://cdn.myanimelist.net/images/anime/1211/151312.jpg",
+    "year": 2005,
+    "score": 6.86,
+    "type": "TV"
+  },
+  {
+    "id": 309,
+    "title": "Akahori Gedou Hour Rabuge",
+    "image": "https://cdn.myanimelist.net/images/anime/4/75541.jpg",
+    "year": 2005,
+    "score": 6.09,
+    "type": "TV"
+  },
+  {
+    "id": 310,
+    "title": "Chiisana Obake: Acchi, Kocchi, Socchi",
+    "image": "https://cdn.myanimelist.net/images/anime/1893/100728.jpg",
+    "year": 1991,
+    "score": 6.09,
+    "type": "TV"
+  },
+  {
+    "id": 311,
+    "title": "Ace wo Nerae!",
+    "image": "https://cdn.myanimelist.net/images/anime/1414/91264.jpg",
+    "year": 1973,
+    "score": 7.09,
+    "type": "TV"
+  },
+  {
+    "id": 312,
+    "title": "Ace wo Nerae! Final Stage",
+    "image": "https://cdn.myanimelist.net/images/anime/6/71784.jpg",
+    "year": "Неизвестно",
+    "score": 6.84,
+    "type": "OVA"
+  },
+  {
+    "id": 313,
+    "title": "Ace wo Nerae! (1979)",
+    "image": "https://cdn.myanimelist.net/images/anime/1249/142309.jpg",
+    "year": "Неизвестно",
+    "score": 6.9,
+    "type": "Movie"
+  },
+  {
+    "id": 314,
+    "title": "Ace wo Nerae! 2",
+    "image": "https://cdn.myanimelist.net/images/anime/6/71785.jpg",
+    "year": "Неизвестно",
+    "score": 7.18,
+    "type": "OVA"
+  },
+  {
+    "id": 315,
+    "title": "Xiao Qian",
+    "image": "https://cdn.myanimelist.net/images/anime/8/28202.jpg",
+    "year": "Неизвестно",
+    "score": 6.38,
+    "type": "Movie"
+  },
+  {
+    "id": 316,
+    "title": "Nageki no Kenkou Yuuryouji",
+    "image": "https://cdn.myanimelist.net/images/anime/9/41561.jpg",
+    "year": "Неизвестно",
+    "score": 6.18,
+    "type": "OVA"
+  },
+  {
+    "id": 317,
+    "title": "Final Fantasy VII: Advent Children",
+    "image": "https://cdn.myanimelist.net/images/anime/1/317.jpg",
+    "year": "Неизвестно",
+    "score": 7.71,
+    "type": "Movie"
+  },
+  {
+    "id": 318,
+    "title": "Hand Maid May",
+    "image": "https://cdn.myanimelist.net/images/anime/1497/140178.jpg",
+    "year": 2000,
+    "score": 6.68,
+    "type": "TV"
+  },
+  {
+    "id": 319,
+    "title": "Happy World!",
+    "image": "https://cdn.myanimelist.net/images/anime/1198/116659.jpg",
+    "year": "Неизвестно",
+    "score": 5.98,
+    "type": "OVA"
+  },
+  {
+    "id": 320,
+    "title": "A Kite",
+    "image": "https://cdn.myanimelist.net/images/anime/1224/113092.jpg",
+    "year": "Неизвестно",
+    "score": 6.53,
+    "type": "OVA"
+  },
+  {
+    "id": 321,
+    "title": "Najica Dengeki Sakusen",
+    "image": "https://cdn.myanimelist.net/images/anime/11/22210.jpg",
+    "year": 2001,
+    "score": 5.96,
+    "type": "TV"
+  },
+  {
+    "id": 322,
+    "title": "Paradise Kiss",
+    "image": "https://cdn.myanimelist.net/images/anime/7/80636.jpg",
+    "year": 2005,
+    "score": 7.88,
+    "type": "TV"
+  },
+  {
+    "id": 323,
+    "title": "Mousou Dairinin",
+    "image": "https://cdn.myanimelist.net/images/anime/7/10240.jpg",
+    "year": 2004,
+    "score": 7.66,
+    "type": "TV"
+  },
+  {
+    "id": 324,
+    "title": "Kidou Keisatsu Patlabor: On Television",
+    "image": "https://cdn.myanimelist.net/images/anime/1739/144310.jpg",
+    "year": 1989,
+    "score": 7.69,
+    "type": "TV"
+  },
+  {
+    "id": 325,
+    "title": "Peach Girl",
+    "image": "https://cdn.myanimelist.net/images/anime/13/75579.jpg",
+    "year": 2005,
+    "score": 6.92,
+    "type": "TV"
+  },
+  {
+    "id": 326,
+    "title": "Petshop of Horrors",
+    "image": "https://cdn.myanimelist.net/images/anime/1293/152502.jpg",
+    "year": 1999,
+    "score": 7.24,
+    "type": "TV"
+  },
+  {
+    "id": 327,
+    "title": "Puchi Pri*Yucie",
+    "image": "https://cdn.myanimelist.net/images/anime/6/20142.jpg",
+    "year": 2002,
+    "score": 7.4,
+    "type": "TV"
+  },
+  {
+    "id": 328,
+    "title": "Piano",
+    "image": "https://cdn.myanimelist.net/images/anime/2/12834.jpg",
+    "year": 2002,
+    "score": 5.98,
+    "type": "TV"
+  },
+  {
+    "id": 329,
+    "title": "Planetes",
+    "image": "https://cdn.myanimelist.net/images/anime/1209/142900.jpg",
+    "year": 2003,
+    "score": 8.24,
+    "type": "TV"
+  },
+  {
+    "id": 330,
+    "title": "Midori no Hibi",
+    "image": "https://cdn.myanimelist.net/images/anime/13/56961.jpg",
+    "year": 2004,
+    "score": 7.21,
+    "type": "TV"
+  },
+  {
+    "id": 331,
+    "title": "Mahoujin Guruguru",
+    "image": "https://cdn.myanimelist.net/images/anime/2/75814.jpg",
+    "year": 1994,
+    "score": 7.58,
+    "type": "TV"
+  },
+  {
+    "id": 332,
+    "title": "Dokidoki♡Densetsu: Mahoujin Guruguru",
+    "image": "https://cdn.myanimelist.net/images/anime/1153/134019.jpg",
+    "year": 2000,
+    "score": 7.11,
+    "type": "TV"
+  },
+  {
+    "id": 333,
+    "title": "Mama wa Shougaku 4-nensei",
+    "image": "https://cdn.myanimelist.net/images/anime/12/87408.jpg",
+    "year": 1992,
+    "score": 7.32,
+    "type": "TV"
+  },
+  {
+    "id": 334,
+    "title": "Marmalade Boy",
+    "image": "https://cdn.myanimelist.net/images/anime/8/6092.jpg",
+    "year": 1994,
+    "score": 7.41,
+    "type": "TV"
+  },
+  {
+    "id": 335,
+    "title": "Matantei Loki Ragnarok",
+    "image": "https://cdn.myanimelist.net/images/anime/13/75300.jpg",
+    "year": 2003,
+    "score": 7.24,
+    "type": "TV"
+  },
+  {
+    "id": 336,
+    "title": "Ginyuu Mokushiroku Meine Liebe",
+    "image": "https://cdn.myanimelist.net/images/anime/11/75547.jpg",
+    "year": 2004,
+    "score": 6.43,
+    "type": "TV"
+  },
+  {
+    "id": 337,
+    "title": "Psychic Academy",
+    "image": "https://cdn.myanimelist.net/images/anime/1886/98806.jpg",
+    "year": 2002,
+    "score": 6.18,
+    "type": "TV"
+  },
+  {
+    "id": 338,
+    "title": "Versailles no Bara",
+    "image": "https://cdn.myanimelist.net/images/anime/9/57043.jpg",
+    "year": 1979,
+    "score": 8.35,
+    "type": "TV"
+  },
+  {
+    "id": 339,
+    "title": "Serial Experiments Lain",
+    "image": "https://cdn.myanimelist.net/images/anime/1718/91550.jpg",
+    "year": 1998,
+    "score": 8.1,
+    "type": "TV"
+  },
+  {
+    "id": 340,
+    "title": "Mutsu Enmei Ryuu Gaiden: Shura no Toki",
+    "image": "https://cdn.myanimelist.net/images/anime/3/56847.jpg",
+    "year": 2004,
+    "score": 7.54,
+    "type": "TV"
+  },
+  {
+    "id": 341,
+    "title": "Spiral: Suiri no Kizuna",
+    "image": "https://cdn.myanimelist.net/images/anime/1771/92118.jpg",
+    "year": 2002,
+    "score": 7.2,
+    "type": "TV"
+  },
+  {
+    "id": 342,
+    "title": "Starship Operators",
+    "image": "https://cdn.myanimelist.net/images/anime/1185/131231.jpg",
+    "year": 2005,
+    "score": 6.92,
+    "type": "TV"
+  },
+  {
+    "id": 343,
+    "title": "Tsukuyomi: Moon Phase",
+    "image": "https://cdn.myanimelist.net/images/anime/13/75255.jpg",
+    "year": 2004,
+    "score": 6.92,
+    "type": "TV"
+  },
+  {
+    "id": 344,
+    "title": "Futatsu no Spica",
+    "image": "https://cdn.myanimelist.net/images/anime/12/73986.jpg",
+    "year": 2003,
+    "score": 7.34,
+    "type": "TV"
+  },
+  {
+    "id": 345,
+    "title": "Eikoku Koi Monogatari Emma",
+    "image": "https://cdn.myanimelist.net/images/anime/5/80117.jpg",
+    "year": 2005,
+    "score": 7.61,
+    "type": "TV"
+  },
+  {
+    "id": 346,
+    "title": "W: Wish",
+    "image": "https://cdn.myanimelist.net/images/anime/1/346.jpg",
+    "year": 2004,
+    "score": 6.11,
+    "type": "TV"
+  },
+  {
+    "id": 347,
+    "title": "Wild Arms: Twilight Venom",
+    "image": "https://cdn.myanimelist.net/images/anime/1532/94186.jpg",
+    "year": 1999,
+    "score": 6.62,
+    "type": "TV"
+  },
+  {
+    "id": 348,
+    "title": "Binzume Yousei",
+    "image": "https://cdn.myanimelist.net/images/anime/3/16917.jpg",
+    "year": 2003,
+    "score": 6.44,
+    "type": "TV"
+  },
+  {
+    "id": 349,
+    "title": "Magical Canan",
+    "image": "https://cdn.myanimelist.net/images/anime/10/75560.jpg",
+    "year": 2005,
+    "score": 6.07,
+    "type": "TV"
+  },
+  {
+    "id": 350,
+    "title": "Ojamajo Doremi",
+    "image": "https://cdn.myanimelist.net/images/anime/1069/133679.jpg",
+    "year": 1999,
+    "score": 7.34,
+    "type": "TV"
+  },
+  {
+    "id": 351,
+    "title": "Ojamajo Doremi Sharp",
+    "image": "https://cdn.myanimelist.net/images/anime/1215/121240.jpg",
+    "year": 2000,
+    "score": 7.47,
+    "type": "TV"
+  },
+  {
+    "id": 352,
+    "title": "Motto! Ojamajo Doremi",
+    "image": "https://cdn.myanimelist.net/images/anime/5/36629.jpg",
+    "year": 2001,
+    "score": 7.47,
+    "type": "TV"
+  },
+  {
+    "id": 353,
+    "title": "Ojamajo Doremi Dokkaan!",
+    "image": "https://cdn.myanimelist.net/images/anime/2/40407.jpg",
+    "year": 2002,
+    "score": 7.74,
+    "type": "TV"
+  },
+  {
+    "id": 354,
+    "title": "UG☆Ultimate Girls",
+    "image": "https://cdn.myanimelist.net/images/anime/1/2455.jpg",
+    "year": 2005,
+    "score": 5.59,
+    "type": "TV"
+  },
+  {
+    "id": 355,
+    "title": "Shakugan no Shana",
+    "image": "https://cdn.myanimelist.net/images/anime/8/21197.jpg",
+    "year": 2005,
+    "score": 7.44,
+    "type": "TV"
+  },
+  {
+    "id": 356,
+    "title": "Fate/stay night",
+    "image": "https://cdn.myanimelist.net/images/anime/4/30327.jpg",
+    "year": 2006,
+    "score": 7.27,
+    "type": "TV"
+  },
+  {
+    "id": 357,
+    "title": "Bokusatsu Tenshi Dokuro-chan",
+    "image": "https://cdn.myanimelist.net/images/anime/10/13210.jpg",
+    "year": "Неизвестно",
+    "score": 6.53,
+    "type": "OVA"
+  },
+  {
+    "id": 358,
+    "title": "Iriya no Sora, UFO no Natsu",
+    "image": "https://cdn.myanimelist.net/images/anime/1108/94990.jpg",
+    "year": "Неизвестно",
+    "score": 6.88,
+    "type": "OVA"
+  },
+  {
+    "id": 359,
+    "title": "I'll/CKBC",
+    "image": "https://cdn.myanimelist.net/images/anime/1/359.jpg",
+    "year": "Неизвестно",
+    "score": 6.16,
+    "type": "OVA"
+  },
+  {
+    "id": 360,
+    "title": "Himiko-den",
+    "image": "https://cdn.myanimelist.net/images/anime/8/80544.jpg",
+    "year": 1999,
+    "score": 6.13,
+    "type": "TV"
+  },
+  {
+    "id": 361,
+    "title": "Memories Off",
+    "image": "https://cdn.myanimelist.net/images/anime/1497/127514.jpg",
+    "year": "Неизвестно",
+    "score": 5.74,
+    "type": "OVA"
+  },
+  {
+    "id": 362,
+    "title": "Memories Off 2nd",
+    "image": "https://cdn.myanimelist.net/images/anime/2/3290.jpg",
+    "year": "Неизвестно",
+    "score": 6.09,
+    "type": "OVA"
+  },
+  {
+    "id": 363,
+    "title": "Memories Off 3.5",
+    "image": "https://cdn.myanimelist.net/images/anime/1802/127516.jpg",
+    "year": "Неизвестно",
+    "score": 6.09,
+    "type": "OVA"
+  },
+  {
+    "id": 364,
+    "title": "Gallery Fake",
+    "image": "https://cdn.myanimelist.net/images/anime/10/30129.jpg",
+    "year": 2005,
+    "score": 7.4,
+    "type": "TV"
+  },
+  {
+    "id": 365,
+    "title": "Fake",
+    "image": "https://cdn.myanimelist.net/images/anime/4/25196.jpg",
+    "year": "Неизвестно",
+    "score": 6.5,
+    "type": "OVA"
+  },
+  {
+    "id": 366,
+    "title": "AIKa",
+    "image": "https://cdn.myanimelist.net/images/anime/11/61673.jpg",
+    "year": "Неизвестно",
+    "score": 5.96,
+    "type": "OVA"
+  },
+  {
+    "id": 367,
+    "title": "Akazukin Chacha OVA",
+    "image": "https://cdn.myanimelist.net/images/anime/1404/95392.jpg",
+    "year": "Неизвестно",
+    "score": 7.03,
+    "type": "OVA"
+  },
+  {
+    "id": 368,
+    "title": "Bible Black",
+    "image": "https://cdn.myanimelist.net/images/anime/13/12768.jpg",
+    "year": "Неизвестно",
+    "score": 6.59,
+    "type": "OVA"
+  },
+  {
+    "id": 369,
+    "title": "Boogiepop wa Warawanai",
+    "image": "https://cdn.myanimelist.net/images/anime/1327/95777.jpg",
+    "year": 2000,
+    "score": 7.15,
+    "type": "TV"
+  },
+  {
+    "id": 370,
+    "title": "Burn Up Excess",
+    "image": "https://cdn.myanimelist.net/images/anime/6/75501.jpg",
+    "year": 1998,
+    "score": 6.53,
+    "type": "TV"
+  },
+  {
+    "id": 371,
+    "title": "Cardcaptor Sakura Movie 1",
+    "image": "https://cdn.myanimelist.net/images/anime/1733/90336.jpg",
+    "year": "Неизвестно",
+    "score": 7.63,
+    "type": "Movie"
+  },
+  {
+    "id": 372,
+    "title": "Cardcaptor Sakura Movie 2: Fuuin Sareta Card",
+    "image": "https://cdn.myanimelist.net/images/anime/1652/90326.jpg",
+    "year": "Неизвестно",
+    "score": 8.21,
+    "type": "Movie"
+  },
+  {
+    "id": 373,
+    "title": "Bannou Bunka Neko-Musume",
+    "image": "https://cdn.myanimelist.net/images/anime/7/10720.jpg",
+    "year": "Неизвестно",
+    "score": 6.68,
+    "type": "OVA"
+  },
+  {
+    "id": 374,
+    "title": "Bannou Bunka Neko-Musume DASH!",
+    "image": "https://cdn.myanimelist.net/images/anime/7/2886.jpg",
+    "year": "Неизвестно",
+    "score": 6.28,
+    "type": "OVA"
+  },
+  {
+    "id": 375,
+    "title": "Bannou Bunka Neko-Musume (1998)",
+    "image": "https://cdn.myanimelist.net/images/anime/10/2875.jpg",
+    "year": 1998,
+    "score": 6.5,
+    "type": "TV"
+  },
+  {
+    "id": 376,
+    "title": "Elfen Lied: Tooriame nite Arui wa, Shoujo wa Ikani Shite Sono Shinjou ni Itatta ka? - Regenschauer",
+    "image": "https://cdn.myanimelist.net/images/anime/1936/121639.jpg",
+    "year": "Неизвестно",
+    "score": 7.12,
+    "type": "Special"
+  },
+  {
+    "id": 377,
+    "title": "eX-Driver",
+    "image": "https://cdn.myanimelist.net/images/anime/8/26197.jpg",
+    "year": "Неизвестно",
+    "score": 6.67,
+    "type": "OVA"
+  },
+  {
+    "id": 378,
+    "title": "eX-Driver the Movie",
+    "image": "https://cdn.myanimelist.net/images/anime/13/26195.jpg",
+    "year": "Неизвестно",
+    "score": 6.57,
+    "type": "Movie"
+  },
+  {
+    "id": 379,
+    "title": "Heppoko Jikken Animation Excel♥Saga",
+    "image": "https://cdn.myanimelist.net/images/anime/2/11744.jpg",
+    "year": 1999,
+    "score": 7.48,
+    "type": "TV"
+  },
+  {
+    "id": 380,
+    "title": "Fushigi Yuugi OVA",
+    "image": "https://cdn.myanimelist.net/images/anime/1171/92443.jpg",
+    "year": "Неизвестно",
+    "score": 7.12,
+    "type": "OVA"
+  },
+  {
+    "id": 381,
+    "title": "Fushigi Yuugi: Dai Ni Bu",
+    "image": "https://cdn.myanimelist.net/images/anime/1591/92444.jpg",
+    "year": "Неизвестно",
+    "score": 7.23,
+    "type": "OVA"
+  },
+  {
+    "id": 382,
+    "title": "Futari Ecchi",
+    "image": "https://cdn.myanimelist.net/images/anime/10/20029.jpg",
+    "year": "Неизвестно",
+    "score": 6.31,
+    "type": "OVA"
+  },
+  {
+    "id": 383,
+    "title": "Galaxy Angel",
+    "image": "https://cdn.myanimelist.net/images/anime/4/6075.jpg",
+    "year": 2001,
+    "score": 7.01,
+    "type": "TV"
+  },
+  {
+    "id": 384,
+    "title": "Gantz",
+    "image": "https://cdn.myanimelist.net/images/anime/13/5998.jpg",
+    "year": 2004,
+    "score": 6.97,
+    "type": "TV"
+  },
+  {
+    "id": 385,
+    "title": "Gilgamesh",
+    "image": "https://cdn.myanimelist.net/images/anime/13/6640.jpg",
+    "year": 2003,
+    "score": 6.59,
+    "type": "TV"
+  },
+  {
+    "id": 386,
+    "title": "H2",
+    "image": "https://cdn.myanimelist.net/images/anime/1480/105967.jpg",
+    "year": 1995,
+    "score": 7.23,
+    "type": "TV"
+  },
+  {
+    "id": 387,
+    "title": "Haibane Renmei",
+    "image": "https://cdn.myanimelist.net/images/anime/9/13134.jpg",
+    "year": 2002,
+    "score": 7.99,
+    "type": "TV"
+  },
+  {
+    "id": 388,
+    "title": "Capeta",
+    "image": "https://cdn.myanimelist.net/images/anime/1467/148890.jpg",
+    "year": 2005,
+    "score": 7.82,
+    "type": "TV"
+  },
+  {
+    "id": 389,
+    "title": "Karas",
+    "image": "https://cdn.myanimelist.net/images/anime/1054/98245.jpg",
+    "year": "Неизвестно",
+    "score": 7.35,
+    "type": "OVA"
+  },
+  {
+    "id": 390,
+    "title": "Suzuka",
+    "image": "https://cdn.myanimelist.net/images/anime/9/33579.jpg",
+    "year": 2005,
+    "score": 7.16,
+    "type": "TV"
+  },
+  {
+    "id": 391,
+    "title": "Tales of Phantasia The Animation",
+    "image": "https://cdn.myanimelist.net/images/anime/11/78319.jpg",
+    "year": "Неизвестно",
+    "score": 6.76,
+    "type": "OVA"
+  },
+  {
+    "id": 392,
+    "title": "Yuu☆Yuu☆Hakusho",
+    "image": "https://cdn.myanimelist.net/images/anime/1228/111372.jpg",
+    "year": 1992,
+    "score": 8.46,
+    "type": "TV"
+  },
+  {
+    "id": 393,
+    "title": "Escaflowne",
+    "image": "https://cdn.myanimelist.net/images/anime/1539/94517.jpg",
+    "year": "Неизвестно",
+    "score": 7.05,
+    "type": "Movie"
+  },
+  {
+    "id": 394,
+    "title": "Ai Yori Aoshi: Enishi",
+    "image": "https://cdn.myanimelist.net/images/anime/10/71425.jpg",
+    "year": 2003,
+    "score": 7.11,
+    "type": "TV"
+  },
+  {
+    "id": 395,
+    "title": "Gantz 2nd Stage",
+    "image": "https://cdn.myanimelist.net/images/anime/10/23247.jpg",
+    "year": 2004,
+    "score": 7.01,
+    "type": "TV"
+  },
+  {
+    "id": 396,
+    "title": "Seikai no Senki",
+    "image": "https://cdn.myanimelist.net/images/anime/11/61111.jpg",
+    "year": 2000,
+    "score": 7.64,
+    "type": "TV"
+  },
+  {
+    "id": 397,
+    "title": "Seikai no Senki II",
+    "image": "https://cdn.myanimelist.net/images/anime/12/61109.jpg",
+    "year": 2001,
+    "score": 7.77,
+    "type": "TV"
+  },
+  {
+    "id": 398,
+    "title": "Seikai no Senki III",
+    "image": "https://cdn.myanimelist.net/images/anime/11/2755.jpg",
+    "year": "Неизвестно",
+    "score": 7.61,
+    "type": "OVA"
+  },
+  {
+    "id": 399,
+    "title": "Seikai no Senki Special",
+    "image": "https://cdn.myanimelist.net/images/anime/3/2754.jpg",
+    "year": "Неизвестно",
+    "score": 7.17,
+    "type": "TV Special"
+  },
+  {
+    "id": 400,
+    "title": "Seihou Bukyou Outlaw Star",
+    "image": "https://cdn.myanimelist.net/images/anime/1868/145122.jpg",
+    "year": 1998,
+    "score": 7.83,
+    "type": "TV"
+  },
+  {
+    "id": 401,
+    "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Seisou-hen",
+    "image": "https://cdn.myanimelist.net/images/anime/1971/90877.jpg",
+    "year": "Неизвестно",
+    "score": 7.96,
+    "type": "OVA"
+  },
+  {
+    "id": 402,
+    "title": "Otogi Juushi Akazukin OVA",
+    "image": "https://cdn.myanimelist.net/images/anime/3/3243.jpg",
+    "year": "Неизвестно",
+    "score": 6.31,
+    "type": "OVA"
+  },
+  {
+    "id": 403,
+    "title": "Hanaukyou Maid-tai",
+    "image": "https://cdn.myanimelist.net/images/anime/12/3066.jpg",
+    "year": 2001,
+    "score": 6.56,
+    "type": "TV"
+  },
+  {
+    "id": 404,
+    "title": "Bastard!! Ankoku no Hakaishin",
+    "image": "https://cdn.myanimelist.net/images/anime/1419/99205.jpg",
+    "year": "Неизвестно",
+    "score": 6.68,
+    "type": "OVA"
+  },
+  {
+    "id": 405,
+    "title": "Blood: The Last Vampire",
+    "image": "https://cdn.myanimelist.net/images/anime/9/18913.jpg",
+    "year": "Неизвестно",
+    "score": 6.87,
+    "type": "Movie"
+  },
+  {
+    "id": 406,
+    "title": "Buzzer Beater",
+    "image": "https://cdn.myanimelist.net/images/anime/6/57421.jpg",
+    "year": 2005,
+    "score": 6.49,
+    "type": "TV"
+  },
+  {
+    "id": 407,
+    "title": "Tantei Gakuen Q",
+    "image": "https://cdn.myanimelist.net/images/anime/1/407.jpg",
+    "year": 2003,
+    "score": 7.73,
+    "type": "TV"
+  },
+  {
+    "id": 408,
+    "title": "Final Fantasy VII: Last Order",
+    "image": "https://cdn.myanimelist.net/images/anime/7/80623.jpg",
+    "year": "Неизвестно",
+    "score": 7.28,
+    "type": "Special"
+  },
+  {
+    "id": 411,
+    "title": "Gun x Sword",
+    "image": "https://cdn.myanimelist.net/images/anime/3/25380.jpg",
+    "year": 2005,
+    "score": 7.24,
+    "type": "TV"
+  },
+  {
+    "id": 412,
+    "title": "Kore ga Watashi no Goshujinsama",
+    "image": "https://cdn.myanimelist.net/images/anime/1133/150641.jpg",
+    "year": 2005,
+    "score": 6.51,
+    "type": "TV"
+  },
+  {
+    "id": 413,
+    "title": "Hametsu no Mars",
+    "image": "https://cdn.myanimelist.net/images/anime/1651/148871.jpg",
+    "year": "Неизвестно",
+    "score": 2.23,
+    "type": "OVA"
+  },
+  {
+    "id": 415,
+    "title": "Tonari no Yamada-kun",
+    "image": "https://cdn.myanimelist.net/images/anime/6/64545.jpg",
+    "year": "Неизвестно",
+    "score": 7.09,
+    "type": "Movie"
+  },
+  {
+    "id": 416,
+    "title": "Kurenai no Buta",
+    "image": "https://cdn.myanimelist.net/images/anime/1728/138709.jpg",
+    "year": "Неизвестно",
+    "score": 7.96,
+    "type": "Movie"
+  },
+  {
+    "id": 417,
+    "title": "Ragnarök The Animation",
+    "image": "https://cdn.myanimelist.net/images/anime/10/2589.jpg",
+    "year": 2004,
+    "score": 6.45,
+    "type": "TV"
+  },
+  {
+    "id": 418,
+    "title": "Ranma ½: Chuugoku Nekonron Daikessen! Okite Yaburi no Gekitou-hen!!",
+    "image": "https://cdn.myanimelist.net/images/anime/13/76023.jpg",
+    "year": "Неизвестно",
+    "score": 7.23,
+    "type": "Movie"
+  },
+  {
+    "id": 419,
+    "title": "Samurai Deeper Kyou",
+    "image": "https://cdn.myanimelist.net/images/anime/1376/147349.jpg",
+    "year": 2002,
+    "score": 6.88,
+    "type": "TV"
+  },
+  {
+    "id": 420,
+    "title": "Spriggan",
+    "image": "https://cdn.myanimelist.net/images/anime/1549/134328.jpg",
+    "year": "Неизвестно",
+    "score": 6.68,
+    "type": "Movie"
+  },
+  {
+    "id": 421,
+    "title": "Stratos 4",
+    "image": "https://cdn.myanimelist.net/images/anime/8/67337.jpg",
+    "year": 2003,
+    "score": 6.62,
+    "type": "TV"
+  },
+  {
+    "id": 422,
+    "title": "Stratos 4 OVA",
+    "image": "https://cdn.myanimelist.net/images/anime/7/7664.jpg",
+    "year": "Неизвестно",
+    "score": 6.65,
+    "type": "OVA"
+  },
+  {
+    "id": 423,
+    "title": "Stratos 4 Advance",
+    "image": "https://cdn.myanimelist.net/images/anime/7/67335.jpg",
+    "year": "Неизвестно",
+    "score": 6.77,
+    "type": "OVA"
+  },
+  {
+    "id": 424,
+    "title": "Dirty Pair",
+    "image": "https://cdn.myanimelist.net/images/anime/2/20673.jpg",
+    "year": 1985,
+    "score": 7.22,
+    "type": "TV"
+  },
+  {
+    "id": 425,
+    "title": "Shiritsu Araiso Koutougakkou Seitokai Shikkoubu",
+    "image": "https://cdn.myanimelist.net/images/anime/7/31701.jpg",
+    "year": "Неизвестно",
+    "score": 6.34,
+    "type": "OVA"
+  },
+  {
+    "id": 426,
+    "title": "Final Fantasy",
+    "image": "https://cdn.myanimelist.net/images/anime/1204/152080.jpg",
+    "year": "Неизвестно",
+    "score": 6.05,
+    "type": "OVA"
+  },
+  {
+    "id": 427,
+    "title": "Kaleido Star",
+    "image": "https://cdn.myanimelist.net/images/anime/1230/98847.jpg",
+    "year": 2003,
+    "score": 7.9,
+    "type": "TV"
+  },
+  {
+    "id": 428,
+    "title": "Kaleido Star: Aratanaru Tsubasa - Extra Stage",
+    "image": "https://cdn.myanimelist.net/images/anime/10/23761.jpg",
+    "year": "Неизвестно",
+    "score": 7.44,
+    "type": "OVA"
+  },
+  {
+    "id": 429,
+    "title": "Kaleido Star: Legend of Phoenix - Layla Hamilton Monogatari",
+    "image": "https://cdn.myanimelist.net/images/anime/7/28863.jpg",
+    "year": "Неизвестно",
+    "score": 7.83,
+    "type": "OVA"
+  },
+  {
+    "id": 430,
+    "title": "Fullmetal Alchemist: The Conqueror of Shamballa",
+    "image": "https://cdn.myanimelist.net/images/anime/1707/94039.jpg",
+    "year": "Неизвестно",
+    "score": 7.5,
+    "type": "Movie"
+  },
+  {
+    "id": 431,
+    "title": "Howl no Ugoku Shiro",
+    "image": "https://cdn.myanimelist.net/images/anime/1470/138723.jpg",
+    "year": "Неизвестно",
+    "score": 8.67,
+    "type": "Movie"
+  },
+  {
+    "id": 432,
+    "title": "Iria: Zeiram The Animation",
+    "image": "https://cdn.myanimelist.net/images/anime/1193/112905.jpg",
+    "year": "Неизвестно",
+    "score": 7.04,
+    "type": "OVA"
+  },
+  {
+    "id": 433,
+    "title": "Kumo no Mukou, Yakusoku no Basho",
+    "image": "https://cdn.myanimelist.net/images/anime/1725/133738.jpg",
+    "year": "Неизвестно",
+    "score": 7.41,
+    "type": "Movie"
+  },
+  {
+    "id": 434,
+    "title": "Legend of Lemnear: Kyokuguro no Tsubasa Valkisas",
+    "image": "https://cdn.myanimelist.net/images/anime/8/26903.jpg",
+    "year": "Неизвестно",
+    "score": 5.56,
+    "type": "OVA"
+  },
+  {
+    "id": 435,
+    "title": "Magic Knight Rayearth",
+    "image": "https://cdn.myanimelist.net/images/anime/1683/97042.jpg",
+    "year": 1994,
+    "score": 7.45,
+    "type": "TV"
+  },
+  {
+    "id": 437,
+    "title": "Perfect Blue",
+    "image": "https://cdn.myanimelist.net/images/anime/1254/134212.jpg",
+    "year": "Неизвестно",
+    "score": 8.55,
+    "type": "Movie"
+  },
+  {
+    "id": 438,
+    "title": "Phantom The Animation",
+    "image": "https://cdn.myanimelist.net/images/anime/12/75176.jpg",
+    "year": "Неизвестно",
+    "score": 6.44,
+    "type": "OVA"
+  },
+  {
+    "id": 439,
+    "title": "RG Veda",
+    "image": "https://cdn.myanimelist.net/images/anime/1487/112102.jpg",
+    "year": "Неизвестно",
+    "score": 6.04,
+    "type": "OVA"
+  },
+  {
+    "id": 440,
+    "title": "Shoujo Kakumei Utena",
+    "image": "https://cdn.myanimelist.net/images/anime/1078/95285.jpg",
+    "year": 1997,
+    "score": 8.23,
+    "type": "TV"
+  },
+  {
+    "id": 441,
+    "title": "Shoujo Kakumei Utena: Adolescence Mokushiroku",
+    "image": "https://cdn.myanimelist.net/images/anime/1268/107516.jpg",
+    "year": "Неизвестно",
+    "score": 7.68,
+    "type": "Movie"
+  },
+  {
+    "id": 442,
+    "title": "Naruto Movie 1: Dai Katsugeki!! Yuki Hime Ninpouchou Dattebayo!",
+    "image": "https://cdn.myanimelist.net/images/anime/1231/134484.jpg",
+    "year": "Неизвестно",
+    "score": 7.13,
+    "type": "Movie"
+  },
+  {
+    "id": 443,
+    "title": "Onegai☆Teacher: Himitsu na Futari",
+    "image": "https://cdn.myanimelist.net/images/anime/5/33671.jpg",
+    "year": "Неизвестно",
+    "score": 7.26,
+    "type": "OVA"
+  },
+  {
+    "id": 444,
+    "title": "Maria-sama ga Miteru: Haru",
+    "image": "https://cdn.myanimelist.net/images/anime/9/75208.jpg",
+    "year": 2004,
+    "score": 7.61,
+    "type": "TV"
+  },
+  {
+    "id": 445,
+    "title": "Tales of Eternia The Animation",
+    "image": "https://cdn.myanimelist.net/images/anime/11/42089.jpg",
+    "year": 2001,
+    "score": 6.18,
+    "type": "TV"
+  },
+  {
+    "id": 446,
+    "title": "Weiß Kreuz Glühen",
+    "image": "https://cdn.myanimelist.net/images/anime/9/23693.jpg",
+    "year": 2002,
+    "score": 6.51,
+    "type": "TV"
+  },
+  {
+    "id": 447,
+    "title": "Weiß Kreuz",
+    "image": "https://cdn.myanimelist.net/images/anime/13/23697.jpg",
+    "year": 1998,
+    "score": 6.67,
+    "type": "TV"
+  },
+  {
+    "id": 448,
+    "title": "Tenjou Tenge: The Ultimate Fight",
+    "image": "https://cdn.myanimelist.net/images/anime/11/7362.jpg",
+    "year": "Неизвестно",
+    "score": 6.99,
+    "type": "OVA"
+  },
+  {
+    "id": 449,
+    "title": "InuYasha Movie 4: Guren no Houraijima",
+    "image": "https://cdn.myanimelist.net/images/anime/1216/94369.jpg",
+    "year": "Неизвестно",
+    "score": 7.55,
+    "type": "Movie"
+  },
+  {
+    "id": 450,
+    "title": "InuYasha Movie 2: Kagami no Naka no Mugenjou",
+    "image": "https://cdn.myanimelist.net/images/anime/1162/92219.jpg",
+    "year": "Неизвестно",
+    "score": 7.67,
+    "type": "Movie"
+  },
+  {
+    "id": 451,
+    "title": "InuYasha Movie 3: Tenka Hadou no Ken",
+    "image": "https://cdn.myanimelist.net/images/anime/1658/95332.jpg",
+    "year": "Неизвестно",
+    "score": 7.8,
+    "type": "Movie"
+  },
+  {
+    "id": 452,
+    "title": "InuYasha Movie 1: Toki wo Koeru Omoi",
+    "image": "https://cdn.myanimelist.net/images/anime/1683/94370.jpg",
+    "year": "Неизвестно",
+    "score": 7.56,
+    "type": "Movie"
+  },
+  {
+    "id": 454,
+    "title": ".hack//Gift",
+    "image": "https://cdn.myanimelist.net/images/anime/2/23085.jpg",
+    "year": "Неизвестно",
+    "score": 6.09,
+    "type": "OVA"
+  },
+  {
+    "id": 455,
+    "title": "Fantastic Children",
+    "image": "https://cdn.myanimelist.net/images/anime/9/77062.jpg",
+    "year": 2004,
+    "score": 7.49,
+    "type": "TV"
+  },
+  {
+    "id": 456,
+    "title": "Gokujou Seitokai",
+    "image": "https://cdn.myanimelist.net/images/anime/7/18714.jpg",
+    "year": 2005,
+    "score": 6.91,
+    "type": "TV"
+  },
+  {
+    "id": 457,
+    "title": "Mushishi",
+    "image": "https://cdn.myanimelist.net/images/anime/2/73862.jpg",
+    "year": 2005,
+    "score": 8.65,
+    "type": "TV"
+  },
+  {
+    "id": 458,
+    "title": "Buttobi!! CPU",
+    "image": "https://cdn.myanimelist.net/images/anime/4/53479.jpg",
+    "year": "Неизвестно",
+    "score": 6.21,
+    "type": "OVA"
+  },
+  {
+    "id": 459,
+    "title": "One Piece Movie 01",
+    "image": "https://cdn.myanimelist.net/images/anime/1770/97704.jpg",
+    "year": "Неизвестно",
+    "score": 7.09,
+    "type": "Movie"
+  },
+  {
+    "id": 460,
+    "title": "One Piece Movie 02: Nejimaki-jima no Daibouken",
+    "image": "https://cdn.myanimelist.net/images/anime/1939/97699.jpg",
+    "year": "Неизвестно",
+    "score": 7.08,
+    "type": "Movie"
+  },
+  {
+    "id": 461,
+    "title": "One Piece Movie 03: Chinjuu-jima no Chopper Oukoku",
+    "image": "https://cdn.myanimelist.net/images/anime/1017/97698.jpg",
+    "year": "Неизвестно",
+    "score": 6.82,
+    "type": "Movie"
+  },
+  {
+    "id": 462,
+    "title": "One Piece Movie 04: Dead End no Bouken",
+    "image": "https://cdn.myanimelist.net/images/anime/1100/116767.jpg",
+    "year": "Неизвестно",
+    "score": 7.51,
+    "type": "Movie"
+  },
+  {
+    "id": 463,
+    "title": "One Piece Movie 05: Norowareta Seiken",
+    "image": "https://cdn.myanimelist.net/images/anime/2/25413.jpg",
+    "year": "Неизвестно",
+    "score": 7.09,
+    "type": "Movie"
+  },
+  {
+    "id": 464,
+    "title": "One Piece Movie 06: Omatsuri Danshaku to Himitsu no Shima",
+    "image": "https://cdn.myanimelist.net/images/anime/1328/147315.jpg",
+    "year": "Неизвестно",
+    "score": 7.78,
+    "type": "Movie"
+  },
+  {
+    "id": 465,
+    "title": "One Piece Movie 07: Karakuri-jou no Mecha Kyohei",
+    "image": "https://cdn.myanimelist.net/images/anime/9/20927.jpg",
+    "year": "Неизвестно",
+    "score": 7.16,
+    "type": "Movie"
+  },
+  {
+    "id": 466,
+    "title": "One Piece: Taose! Kaizoku Ganzack",
+    "image": "https://cdn.myanimelist.net/images/anime/1848/96972.jpg",
+    "year": "Неизвестно",
+    "score": 6.69,
+    "type": "OVA"
+  },
+  {
+    "id": 467,
+    "title": "Koukaku Kidoutai: Stand Alone Complex",
+    "image": "https://cdn.myanimelist.net/images/anime/11/50857.jpg",
+    "year": 2002,
+    "score": 8.42,
+    "type": "TV"
+  },
+  {
+    "id": 468,
+    "title": "Innocence",
+    "image": "https://cdn.myanimelist.net/images/anime/10/75628.jpg",
+    "year": "Неизвестно",
+    "score": 7.78,
+    "type": "Movie"
+  },
+  {
+    "id": 469,
+    "title": "Karin",
+    "image": "https://cdn.myanimelist.net/images/anime/9/79205.jpg",
+    "year": 2005,
+    "score": 7.1,
+    "type": "TV"
+  },
+  {
+    "id": 470,
+    "title": "Okusama wa Joshikousei (TV)",
+    "image": "https://cdn.myanimelist.net/images/anime/4/18925.jpg",
+    "year": 2005,
+    "score": 6.3,
+    "type": "TV"
+  },
+  {
+    "id": 471,
+    "title": "To Heart 2",
+    "image": "https://cdn.myanimelist.net/images/anime/1030/152213.jpg",
+    "year": 2005,
+    "score": 6.47,
+    "type": "TV"
+  },
+  {
+    "id": 472,
+    "title": "To Heart",
+    "image": "https://cdn.myanimelist.net/images/anime/8/29922.jpg",
+    "year": 1999,
+    "score": 6.59,
+    "type": "TV"
+  },
+  {
+    "id": 473,
+    "title": "Tide-Line Blue",
+    "image": "https://cdn.myanimelist.net/images/anime/9/75832.jpg",
+    "year": 2005,
+    "score": 6.57,
+    "type": "TV"
+  },
+  {
+    "id": 474,
+    "title": "Macross Plus",
+    "image": "https://cdn.myanimelist.net/images/anime/12/75807.jpg",
+    "year": "Неизвестно",
+    "score": 7.7,
+    "type": "OVA"
+  },
+  {
+    "id": 475,
+    "title": "Hotori: Tada Saiwai wo Koinegau",
+    "image": "https://cdn.myanimelist.net/images/anime/1399/153147.jpg",
+    "year": "Неизвестно",
+    "score": 6.85,
+    "type": "TV Special"
+  },
+  {
+    "id": 476,
+    "title": "Ginban Kaleidoscope",
+    "image": "https://cdn.myanimelist.net/images/anime/8/19926.jpg",
+    "year": 2005,
+    "score": 7.29,
+    "type": "TV"
+  },
+  {
+    "id": 477,
+    "title": "Aria the Animation",
+    "image": "https://cdn.myanimelist.net/images/anime/2/77620.jpg",
+    "year": 2005,
+    "score": 7.68,
+    "type": "TV"
+  },
+  {
+    "id": 478,
+    "title": "Sousei no Aquarion",
+    "image": "https://cdn.myanimelist.net/images/anime/11/76291.jpg",
+    "year": 2005,
+    "score": 7.08,
+    "type": "TV"
+  },
+  {
+    "id": 479,
+    "title": "Ueki no Housoku",
+    "image": "https://cdn.myanimelist.net/images/anime/8/20596.jpg",
+    "year": 2005,
+    "score": 7.71,
+    "type": "TV"
+  },
+  {
+    "id": 481,
+    "title": "Yu☆Gi☆Oh! Duel Monsters",
+    "image": "https://cdn.myanimelist.net/images/anime/3/77055.jpg",
+    "year": 2000,
+    "score": 7.51,
+    "type": "TV"
+  },
+  {
+    "id": 482,
+    "title": "Yu☆Gi☆Oh! Duel Monsters GX",
+    "image": "https://cdn.myanimelist.net/images/anime/6/20873.jpg",
+    "year": 2004,
+    "score": 7.22,
+    "type": "TV"
+  },
+  {
+    "id": 483,
+    "title": "Kurau Phantom Memory",
+    "image": "https://cdn.myanimelist.net/images/anime/1997/106096.jpg",
+    "year": 2004,
+    "score": 7.27,
+    "type": "TV"
+  },
+  {
+    "id": 484,
+    "title": "Gensoumaden Saiyuuki Movie: Requiem - Erabarezaru Mono e no Chinkonka",
+    "image": "https://cdn.myanimelist.net/images/anime/1628/106419.jpg",
+    "year": "Неизвестно",
+    "score": 7.3,
+    "type": "Movie"
+  },
+  {
+    "id": 485,
+    "title": "Damekko Doubutsu",
+    "image": "https://cdn.myanimelist.net/images/anime/1515/151281.jpg",
+    "year": 2005,
+    "score": 7.22,
+    "type": "TV"
+  },
+  {
+    "id": 486,
+    "title": "Kino no Tabi: The Beautiful World",
+    "image": "https://cdn.myanimelist.net/images/anime/1763/95397.jpg",
+    "year": 2003,
+    "score": 8.28,
+    "type": "TV"
+  },
+  {
+    "id": 487,
+    "title": "Girls Bravo: Second Season",
+    "image": "https://cdn.myanimelist.net/images/anime/1538/133872.jpg",
+    "year": 2005,
+    "score": 6.59,
+    "type": "TV"
+  },
+  {
+    "id": 488,
+    "title": "Ichigo Mashimaro",
+    "image": "https://cdn.myanimelist.net/images/anime/10/11042.jpg",
+    "year": 2005,
+    "score": 7.62,
+    "type": "TV"
+  },
+  {
+    "id": 489,
+    "title": "Kamichu!",
+    "image": "https://cdn.myanimelist.net/images/anime/3/24641.jpg",
+    "year": 2005,
+    "score": 7.35,
+    "type": "TV"
+  },
+  {
+    "id": 490,
+    "title": "Paniponi Dash!",
+    "image": "https://cdn.myanimelist.net/images/anime/1581/138842.jpg",
+    "year": 2005,
+    "score": 7.42,
+    "type": "TV"
+  },
+  {
+    "id": 492,
+    "title": "Armitage III: Dual-Matrix",
+    "image": "https://cdn.myanimelist.net/images/anime/1903/127567.jpg",
+    "year": "Неизвестно",
+    "score": 6.79,
+    "type": "Movie"
+  },
+  {
+    "id": 493,
+    "title": "Armitage III: Poly-Matrix",
+    "image": "https://cdn.myanimelist.net/images/anime/9/2859.jpg",
+    "year": "Неизвестно",
+    "score": 7.04,
+    "type": "Movie"
+  },
+  {
+    "id": 495,
+    "title": "Bakuretsu Hunters",
+    "image": "https://cdn.myanimelist.net/images/anime/1607/96463.jpg",
+    "year": 1995,
+    "score": 6.64,
+    "type": "TV"
+  },
+  {
+    "id": 496,
+    "title": "Kamui no Ken",
+    "image": "https://cdn.myanimelist.net/images/anime/1073/94233.jpg",
+    "year": "Неизвестно",
+    "score": 6.61,
+    "type": "Movie"
+  },
+  {
+    "id": 497,
+    "title": "Yami to Boushi to Hon no Tabibito",
+    "image": "https://cdn.myanimelist.net/images/anime/1894/124184.jpg",
+    "year": 2003,
+    "score": 6.5,
+    "type": "TV"
+  },
+  {
+    "id": 498,
+    "title": "Haja Taisei Dangaiou",
+    "image": "https://cdn.myanimelist.net/images/anime/1262/92742.jpg",
+    "year": "Неизвестно",
+    "score": 6.14,
+    "type": "OVA"
+  },
+  {
+    "id": 499,
+    "title": "Makai Toshi Shinjuku",
+    "image": "https://cdn.myanimelist.net/images/anime/1554/149689.jpg",
+    "year": "Неизвестно",
+    "score": 6.17,
+    "type": "OVA"
+  },
+  {
+    "id": 501,
+    "title": "Doraemon",
+    "image": "https://cdn.myanimelist.net/images/anime/10/33865.jpg",
+    "year": 1973,
+    "score": 7.4,
+    "type": "TV"
+  },
+  {
+    "id": 502,
+    "title": "Dragon Ball Movie 1: Shen Long no Densetsu",
+    "image": "https://cdn.myanimelist.net/images/anime/1992/121522.jpg",
+    "year": "Неизвестно",
+    "score": 6.74,
+    "type": "Movie"
+  },
+  {
+    "id": 503,
+    "title": "Eien no Aselia",
+    "image": "https://cdn.myanimelist.net/images/anime/1405/112180.jpg",
+    "year": "Неизвестно",
+    "score": 5.3,
+    "type": "OVA"
+  },
+  {
+    "id": 504,
+    "title": "Garou Densetsu: The Motion Picture",
+    "image": "https://cdn.myanimelist.net/images/anime/1460/92435.jpg",
+    "year": "Неизвестно",
+    "score": 6.56,
+    "type": "Movie"
+  },
+  {
+    "id": 505,
+    "title": "Fushigiboshi no☆Futagohime",
+    "image": "https://cdn.myanimelist.net/images/anime/1193/133527.jpg",
+    "year": 2005,
+    "score": 7.28,
+    "type": "TV"
+  },
+  {
+    "id": 506,
+    "title": "Glass no Kamen",
+    "image": "https://cdn.myanimelist.net/images/anime/6/39571.jpg",
+    "year": 1984,
+    "score": 7.33,
+    "type": "TV"
+  },
+  {
+    "id": 507,
+    "title": "Gravitation: Lyrics of Love",
+    "image": "https://cdn.myanimelist.net/images/anime/1656/94257.jpg",
+    "year": "Неизвестно",
+    "score": 6.87,
+    "type": "OVA"
+  },
+  {
+    "id": 508,
+    "title": "Tottoko Hamtarou",
+    "image": "https://cdn.myanimelist.net/images/anime/3/21562.jpg",
+    "year": 2000,
+    "score": 7.02,
+    "type": "TV"
+  },
+  {
+    "id": 509,
+    "title": "I My Me! Strawberry Eggs",
+    "image": "https://cdn.myanimelist.net/images/anime/1414/93964.jpg",
+    "year": 2001,
+    "score": 6.73,
+    "type": "TV"
+  },
+  {
+    "id": 510,
+    "title": "Kakyuusei 2: Hitomi no Naka no Shoujo-tachi",
+    "image": "https://cdn.myanimelist.net/images/anime/1643/129530.jpg",
+    "year": 2004,
+    "score": 5.77,
+    "type": "TV"
+  },
+  {
+    "id": 511,
+    "title": "Kidou Shinsengumi Moeyo Ken TV",
+    "image": "https://cdn.myanimelist.net/images/anime/4/3461.jpg",
+    "year": 2005,
+    "score": 6.12,
+    "type": "TV"
+  },
+  {
+    "id": 512,
+    "title": "Majo no Takkyuubin",
+    "image": "https://cdn.myanimelist.net/images/anime/1579/140483.jpg",
+    "year": "Неизвестно",
+    "score": 8.23,
+    "type": "Movie"
+  },
+  {
+    "id": 513,
+    "title": "Tenkuu no Shiro Laputa",
+    "image": "https://cdn.myanimelist.net/images/anime/5/37799.jpg",
+    "year": "Неизвестно",
+    "score": 8.26,
+    "type": "Movie"
+  },
+  {
+    "id": 514,
+    "title": "Cossette no Shouzou",
+    "image": "https://cdn.myanimelist.net/images/anime/11/77004.jpg",
+    "year": "Неизвестно",
+    "score": 6.77,
+    "type": "OVA"
+  },
+  {
+    "id": 515,
+    "title": "Hajimari no Boukensha-tachi: Legend of Crystania",
+    "image": "https://cdn.myanimelist.net/images/anime/1792/139228.jpg",
+    "year": "Неизвестно",
+    "score": 6,
+    "type": "Movie"
+  },
+  {
+    "id": 516,
+    "title": "Keroro Gunsou",
+    "image": "https://cdn.myanimelist.net/images/anime/1121/117792.jpg",
+    "year": 2004,
+    "score": 7.7,
+    "type": "TV"
+  },
+  {
+    "id": 517,
+    "title": "School Rumble: Ichi Gakki Hoshuu",
+    "image": "https://cdn.myanimelist.net/images/anime/5/75489.jpg",
+    "year": "Неизвестно",
+    "score": 7.7,
+    "type": "OVA"
+  },
+  {
+    "id": 518,
+    "title": "Mahou no Princess Minky Momo",
+    "image": "https://cdn.myanimelist.net/images/anime/1704/105810.jpg",
+    "year": 1982,
+    "score": 6.91,
+    "type": "TV"
+  },
+  {
+    "id": 519,
+    "title": "Mahoraba: Heartful Days",
+    "image": "https://cdn.myanimelist.net/images/anime/3/50903.jpg",
+    "year": 2005,
+    "score": 7.28,
+    "type": "TV"
+  },
+  {
+    "id": 520,
+    "title": "Marmalade Boy Movie",
+    "image": "https://cdn.myanimelist.net/images/anime/9/4286.jpg",
+    "year": "Неизвестно",
+    "score": 7.28,
+    "type": "Movie"
+  },
+  {
+    "id": 521,
+    "title": "Mermaid Melody Pichi Pichi Pitch",
+    "image": "https://cdn.myanimelist.net/images/anime/3/9640.jpg",
+    "year": 2003,
+    "score": 7.21,
+    "type": "TV"
+  },
+  {
+    "id": 522,
+    "title": "Metropolis",
+    "image": "https://cdn.myanimelist.net/images/anime/4/75601.jpg",
+    "year": "Неизвестно",
+    "score": 7.52,
+    "type": "Movie"
+  },
+  {
+    "id": 523,
+    "title": "Tonari no Totoro",
+    "image": "https://cdn.myanimelist.net/images/anime/1110/147278.jpg",
+    "year": "Неизвестно",
+    "score": 8.25,
+    "type": "Movie"
+  },
+  {
+    "id": 524,
+    "title": "Onegai☆Twins: Natsu wa Owaranai",
+    "image": "https://cdn.myanimelist.net/images/anime/6/67017.jpg",
+    "year": "Неизвестно",
+    "score": 6.98,
+    "type": "OVA"
+  },
+  {
+    "id": 525,
+    "title": "Otogizoushi",
+    "image": "https://cdn.myanimelist.net/images/anime/9/16736.jpg",
+    "year": 2004,
+    "score": 6.9,
+    "type": "TV"
+  },
+  {
+    "id": 526,
+    "title": "Boku no Chikyuu wo Mamotte",
+    "image": "https://cdn.myanimelist.net/images/anime/5/25035.jpg",
+    "year": "Неизвестно",
+    "score": 7.07,
+    "type": "OVA"
+  },
+  {
+    "id": 527,
+    "title": "Pokemon",
+    "image": "https://cdn.myanimelist.net/images/anime/1787/140239.jpg",
+    "year": 1997,
+    "score": 7.41,
+    "type": "TV"
+  },
+  {
+    "id": 528,
+    "title": "Pokemon Movie 01: Mewtwo no Gyakushuu",
+    "image": "https://cdn.myanimelist.net/images/anime/1513/140273.jpg",
+    "year": "Неизвестно",
+    "score": 7.67,
+    "type": "Movie"
+  },
+  {
+    "id": 529,
+    "title": "Saishuu Heiki Kanojo",
+    "image": "https://cdn.myanimelist.net/images/anime/1/529.jpg",
+    "year": 2002,
+    "score": 7.13,
+    "type": "TV"
+  },
+  {
+    "id": 530,
+    "title": "Bishoujo Senshi Sailor Moon",
+    "image": "https://cdn.myanimelist.net/images/anime/1440/92258.jpg",
+    "year": 1992,
+    "score": 7.75,
+    "type": "TV"
+  },
+  {
+    "id": 531,
+    "title": "Bishoujo Senshi Sailor Moon R: The Movie",
+    "image": "https://cdn.myanimelist.net/images/anime/12/18897.jpg",
+    "year": "Неизвестно",
+    "score": 7.73,
+    "type": "Movie"
+  },
+  {
+    "id": 532,
+    "title": "Bishoujo Senshi Sailor Moon S",
+    "image": "https://cdn.myanimelist.net/images/anime/1077/92346.jpg",
+    "year": 1994,
+    "score": 7.91,
+    "type": "TV"
+  }
+]
